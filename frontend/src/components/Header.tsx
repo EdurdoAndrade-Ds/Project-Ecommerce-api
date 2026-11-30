@@ -6,15 +6,15 @@ import { useUI } from '../context/UIContext';
 import { Button } from './ui/Button';
 
 const navClass = ({ isActive }: { isActive: boolean }) =>
-  `inline-flex h-11 items-center rounded-control px-3 text-[15px] font-medium transition-colors ${
+  `inline-flex h-11 items-center whitespace-nowrap rounded-control px-3 text-[15px] font-medium transition-colors ${
     isActive ? 'text-primary' : 'text-ink-muted hover:bg-slate-100 hover:text-ink'
   }`;
 
 export function Logo() {
   return (
-    <Link to="/" className="flex h-11 items-center gap-2 rounded-control" aria-label="E-Commerce Platform, página inicial">
+    <Link to="/" className="flex h-11 shrink-0 items-center gap-2 rounded-control" aria-label="E-Commerce Platform, página inicial">
       <img src="/favicon.svg" alt="" className="h-8 w-8" />
-      <span className="hidden text-[17px] font-semibold tracking-tight text-ink sm:inline">E-Commerce Platform</span>
+      <span className="hidden text-[17px] font-semibold tracking-tight text-ink lg:inline">E-Commerce Platform</span>
     </Link>
   );
 }
@@ -27,10 +27,11 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="page-container flex h-16 items-center gap-4">
+      <div className="page-container flex h-16 items-center gap-2 sm:gap-4">
         <Logo />
-        <nav aria-label="Principal" className="ml-2 flex items-center gap-1">
-          <NavLink to="/" end className={navClass}>
+        <nav aria-label="Principal" className="flex items-center gap-1 sm:ml-2">
+          {/* No mobile o logo já leva ao catálogo; o link sai para caber "Meus pedidos". */}
+          <NavLink to="/" end className={(a) => `${navClass(a)} hidden sm:inline-flex`}>
             Catálogo
           </NavLink>
           {isAuthenticated && (
@@ -40,15 +41,15 @@ export function Header() {
           )}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex shrink-0 items-center gap-2">
           {isAuthenticated ? (
             <>
-              <span className="hidden items-center gap-2 text-[15px] text-ink-muted md:flex">
+              <span className="hidden items-center gap-2 text-[15px] text-ink-muted lg:flex">
                 <User size={18} aria-hidden="true" />
                 Olá, <strong className="font-semibold text-ink">{firstName}</strong>
               </span>
-              <Button variant="ghost" size="sm" onClick={logout} leftIcon={<LogOut size={18} />}>
-                Sair
+              <Button variant="ghost" size="sm" onClick={logout} leftIcon={<LogOut size={18} />} aria-label="Sair" className="px-3 sm:px-4">
+                <span className="hidden sm:inline">Sair</span>
               </Button>
             </>
           ) : (
