@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Estados forçados (data-force="hover|focus") existem só para a página
+ * /design-system: permitem fotografar Hover e Focus sem interação.
+ */
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.primary.DEFAULT');
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-page px-4 sm:px-8 xl:px-20;
+  }
+
+  .price {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- Button ---------- */
+  .btn {
+    @apply relative inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-control
+      border text-[15px] font-semibold leading-none transition-colors duration-150;
+  }
+  .btn:focus-visible,
+  .btn[data-force='focus'] {
+    outline: 2px solid theme('colors.primary.DEFAULT');
+    outline-offset: 2px;
+  }
+  .btn-md {
+    @apply h-12 px-5;
+  }
+  .btn-sm {
+    @apply h-11 px-4 text-sm;
+  }
+  .btn-icon {
+    @apply h-11 w-11 px-0;
+  }
+  .btn-primary {
+    @apply border-primary bg-primary text-white;
+  }
+  .btn-primary:hover:not(:disabled),
+  .btn-primary[data-force='hover'] {
+    @apply border-primary-hover bg-primary-hover;
+  }
+  .btn-secondary {
+    @apply border-line-strong bg-surface text-ink;
+  }
+  .btn-secondary:hover:not(:disabled),
+  .btn-secondary[data-force='hover'] {
+    @apply border-ink-subtle bg-canvas;
+  }
+  .btn-danger {
+    @apply border-danger bg-danger text-white;
+  }
+  .btn-danger:hover:not(:disabled),
+  .btn-danger[data-force='hover'] {
+    @apply border-danger-hover bg-danger-hover;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent text-ink-muted;
+  }
+  .btn-ghost:hover:not(:disabled),
+  .btn-ghost[data-force='hover'] {
+    @apply bg-slate-100 text-ink;
+  }
+  .btn:disabled {
+    @apply cursor-not-allowed border-line bg-slate-100 text-slate-400;
+  }
+  .btn[aria-busy='true'] {
+    @apply cursor-progress;
+  }
+  .btn[aria-busy='true']:disabled {
+    @apply border-transparent;
+  }
+  .btn-primary[aria-busy='true']:disabled {
+    @apply bg-primary text-white opacity-80;
+  }
+  .btn-danger[aria-busy='true']:disabled {
+    @apply bg-danger text-white opacity-80;
+  }
+  .btn-secondary[aria-busy='true']:disabled {
+    @apply border-line-strong bg-surface text-ink opacity-80;
+  }
+  .btn[data-error='true'] {
+    @apply border-danger ring-1 ring-danger;
+  }
+
+  /* ---------- Input ---------- */
+  .field-input {
+    @apply h-12 w-full rounded-control border border-line-strong bg-surface px-4 text-[15px] text-ink
+      placeholder:text-ink-subtle transition-colors duration-150;
+  }
+  .field-input:hover:not(:disabled):not(:focus),
+  .field-input[data-force='hover'] {
+    @apply border-ink-subtle;
+  }
+  .field-input:focus,
+  .field-input[data-force='focus'] {
+    @apply border-primary;
+    outline: 2px solid theme('colors.primary.DEFAULT');
+    outline-offset: 0;
+  }
+  .field-input[aria-invalid='true'] {
+    @apply border-danger;
+  }
+  .field-input[aria-invalid='true']:focus {
+    outline-color: theme('colors.danger.DEFAULT');
+  }
+  .field-input:disabled {
+    @apply cursor-not-allowed border-line bg-slate-100 text-slate-400;
+  }
+
+  /* ---------- Skeleton ---------- */
+  .skeleton {
+    @apply relative overflow-hidden rounded-control bg-slate-200/70;
+  }
+  .skeleton::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/60 to-transparent;
+  }
+
+  /* ---------- Card ---------- */
+  .card {
+    @apply rounded-card border border-line bg-surface shadow-card;
+  }
+}
