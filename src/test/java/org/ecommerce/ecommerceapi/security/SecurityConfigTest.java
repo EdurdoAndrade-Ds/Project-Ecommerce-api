@@ -150,4 +150,20 @@ class SecurityConfigTest {
                 );
     }
 
+    @Test
+    void testProductCatalogReadIsPublic() throws Exception {
+        mockMvc.perform(get("/produtos"))
+                .andExpect(result ->
+                    assertThat(result.getResponse().getStatus()).isNotIn(401, 403)
+                );
+    }
+
+    @Test
+    void testProductWriteStillRequiresAuth() throws Exception {
+        mockMvc.perform(post("/produtos")
+                .contentType("application/json")
+                .content("{\"nome\":\"X\",\"preco\":10,\"estoque\":1}"))
+                .andExpect(status().isForbidden());
+    }
+
 }
