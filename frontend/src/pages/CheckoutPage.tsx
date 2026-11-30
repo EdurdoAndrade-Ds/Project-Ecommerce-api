@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, Lock, ShoppingCart } from 'lucide-react';
-import { CartLine, itemProblem } from '../components/CartDrawer';
+import { CartLine } from '../components/CartDrawer';
 import { SessionExpiredAlert } from '../components/SessionAlerts';
 import { AlertBanner } from '../components/ui/AlertBanner';
 import { Button } from '../components/ui/Button';
@@ -11,6 +11,7 @@ import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { useUI } from '../context/UIContext';
 import { isAuthError, isNetworkError } from '../lib/api';
+import { itemProblem } from '../lib/domain';
 import { formatPrice, plural } from '../lib/format';
 import { getPayments, savePayment } from '../lib/payments';
 import { readJSON, STORAGE_KEYS, writeJSON } from '../lib/storage';
@@ -244,7 +245,7 @@ export function CheckoutPage() {
                       disabled={hasCartProblem || cart.items.length === 0}
                       error={orderError === 'generic'}
                     >
-                      {orderError ? 'Tentar novamente' : 'Confirmar pedido'}
+                      {orderError && orderError !== 'auth' ? 'Tentar novamente' : 'Confirmar pedido'}
                     </Button>
                   </div>
                 </>
@@ -310,7 +311,7 @@ export function CheckoutPage() {
                     error={payError === 'generic'}
                     leftIcon={<Lock size={18} />}
                   >
-                    {payError ? 'Tentar novamente' : `Pagar ${formatPrice(activePending.order.total)}`}
+                    {payError && payError !== 'auth' ? 'Tentar novamente' : `Pagar ${formatPrice(activePending.order.total)}`}
                   </Button>
                 </div>
               </div>
