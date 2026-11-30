@@ -245,7 +245,7 @@ export function CheckoutPage() {
                       disabled={hasCartProblem || cart.items.length === 0}
                       error={orderError === 'generic'}
                     >
-                      {orderError ? 'Tentar novamente' : 'Confirmar pedido'}
+                      {orderError && orderError !== 'auth' ? 'Tentar novamente' : 'Confirmar pedido'}
                     </Button>
                   </div>
                 </>
@@ -311,7 +311,7 @@ export function CheckoutPage() {
                     error={payError === 'generic'}
                     leftIcon={<Lock size={18} />}
                   >
-                    {payError ? 'Tentar novamente' : `Pagar ${formatPrice(activePending.order.total)}`}
+                    {payError && payError !== 'auth' ? 'Tentar novamente' : `Pagar ${formatPrice(activePending.order.total)}`}
                   </Button>
                 </div>
               </div>
