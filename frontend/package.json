@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "prints": "node scripts/ux-prints.cjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.1.0",
