@@ -1,3 +1,4 @@
+import type { CartItem } from '../context/CartContext';
 import type { Order, Payment, Product } from '../types/api';
 
 /** Abaixo ou igual a este número, mostramos "Últimas unidades". Decisão de UX do front. */
@@ -36,3 +37,7 @@ export function orderStatus(order: Order, cancelledIds: Set<number>, payments: R
 }
 
 export const orderItemCount = (o: Order) => o.itens.reduce((sum, i) => sum + i.quantidade, 0);
+
+/** Problema que impede finalizar a compra com este item (null = item válido). */
+export const itemProblem = (i: CartItem) =>
+  i.estoque <= 0 ? 'Produto esgotado. Remova para continuar.' : i.quantidade > i.estoque ? `Só há ${i.estoque} em estoque.` : null;

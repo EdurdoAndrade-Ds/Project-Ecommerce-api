@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, Lock, ShoppingCart } from 'lucide-react';
-import { CartLine, itemProblem } from '../components/CartDrawer';
+import { CartLine } from '../components/CartDrawer';
 import { SessionExpiredAlert } from '../components/SessionAlerts';
 import { AlertBanner } from '../components/ui/AlertBanner';
 import { Button } from '../components/ui/Button';
@@ -11,6 +11,7 @@ import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { useUI } from '../context/UIContext';
 import { isAuthError, isNetworkError } from '../lib/api';
+import { itemProblem } from '../lib/domain';
 import { formatPrice, plural } from '../lib/format';
 import { getPayments, savePayment } from '../lib/payments';
 import { readJSON, STORAGE_KEYS, writeJSON } from '../lib/storage';

@@ -3,15 +3,13 @@ import { useNavigate } from 'react-router-dom';
 import { AlertCircle, ShoppingCart, Trash2 } from 'lucide-react';
 import { useCart, type CartItem } from '../context/CartContext';
 import { useUI } from '../context/UIContext';
+import { itemProblem } from '../lib/domain';
 import { formatPrice, plural } from '../lib/format';
 import { productsApi } from '../services';
 import { Button } from './ui/Button';
 import { Drawer } from './ui/Drawer';
 import { QuantityStepper } from './ui/QuantityStepper';
 import { Skeleton } from './ui/Skeleton';
-
-export const itemProblem = (i: CartItem) =>
-  i.estoque <= 0 ? 'Produto esgotado. Remova para continuar.' : i.quantidade > i.estoque ? `Só há ${i.estoque} em estoque.` : null;
 
 export function CartLine({ item, compact = false }: { item: CartItem; compact?: boolean }) {
   const { setQuantity, remove } = useCart();
