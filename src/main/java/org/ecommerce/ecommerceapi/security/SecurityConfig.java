@@ -37,6 +37,8 @@ public class SecurityConfig {
                         // === PÚBLICOS ===
                         .requestMatchers(HttpMethod.POST, "/client", "/client/").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/version").permitAll()
+                        // Catálogo público: apenas leitura de produtos (escrita continua protegida)
+                        .requestMatchers(HttpMethod.GET, "/produtos", "/produtos/**").permitAll()
                         .requestMatchers("/auth/**", "/swagger-ui.html", "/swagger-ui/**", "/v3/api-docs/**").permitAll()
 
                         // === PROTEGIDOS ===

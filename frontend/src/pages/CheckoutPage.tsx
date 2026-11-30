@@ -82,13 +82,20 @@ export function CheckoutPage() {
   useEffect(() => {
     if (!isAuthenticated && cart.items.length > 0 && !askedLogin.current) {
       askedLogin.current = true;
-      openAuth({ reason: 'checkout' });
+      openAuth({ reason: status === 'expired' ? 'expired' : 'checkout' });
     }
-  }, [isAuthenticated, cart.items.length, openAuth]);
+  }, [isAuthenticated, cart.items.length, openAuth, status]);
 
   useEffect(() => {
     headingRef.current?.focus();
   }, [step]);
+
+  // Depois de entrar novamente, o aviso de sessão expirada sai e o botão volta a "Pagar".
+  useEffect(() => {
+    if (!isAuthenticated) return;
+    setOrderError((e) => (e === 'auth' ? null : e));
+    setPayError((e) => (e === 'auth' ? null : e));
+  }, [isAuthenticated]);
 
   const createOrder = async () => {
     setOrderError(null);
