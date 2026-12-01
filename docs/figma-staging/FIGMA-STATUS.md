@@ -47,3 +47,10 @@ Estado por fase: Fase 1 pendente · Fase 2 pendente · Fase 3 pendente · Fase 4
 ## Observação sobre o processo
 
 As skills `superpowers:*` (brainstorming, writing-plans, subagent-driven-development) não existem neste ambiente. O plano acima foi feito direto, sem subagentes, porque as chamadas ao Figma gastam o mesmo limite da conta e não há ganho em paralelizar.
+
+## Segunda tentativa (2026-12-01, após verificação do status educacional)
+
+- `whoami`: continua só com "Eduardo Andrade's team" (Starter) e "Projeto Integrador" (estudante, assento View). Nenhuma equipe EDU Pro apareceu.
+- `use_figma` de leitura no arquivo `TTU1J84wNgt60UcMCaavuC`: mesmo erro de limite do plano Starter. Parei sem nova tentativa.
+- Chamadas desta tentativa: 2 (`whoami` ok, `use_figma` bloqueado). Total acumulado: 6. Fases 1 a 5 continuam em 0.
+- Para destravar: criar a equipe EDU Pro, mover (ou duplicar) o arquivo do E-Commerce para ela e criar o BookWise nela, passando o `planKey` da nova equipe. A chave do arquivo muda se ele for duplicado.
