@@ -1,0 +1,830 @@
+{
+  "projeto": "E-Commerce Platform (Web)",
+  "viewports": {
+    "desktop": "1440x900",
+    "mobile": "390x844",
+    "deviceScaleFactor": 2
+  },
+  "telas": [
+    {
+      "id": "05-01",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "catalogo-visitante",
+      "viewport": "1440x900",
+      "png": "png/05-01-catalogo-visitante.png",
+      "html": "html/05-01-catalogo-visitante.html",
+      "rota": "/",
+      "estado": "Catálogo público com 8 produtos: disponível, desconto, últimas unidades e esgotado",
+      "notas": "Abrir / sem sessão; GET /produtos simulado com fixtures/produtos.json"
+    },
+    {
+      "id": "05-02",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "catalogo-logado-com-carrinho",
+      "viewport": "1440x900",
+      "png": "png/05-02-catalogo-logado-com-carrinho.png",
+      "html": "html/05-02-catalogo-logado-com-carrinho.html",
+      "rota": "/",
+      "estado": "Catálogo com cliente logado (\"Olá, Ana\"), selo do carrinho e \"N no carrinho\" nos cards",
+      "notas": "localStorage ecp.auth.v1 (token fictício) e ecp.cart.v1 com 2 itens"
+    },
+    {
+      "id": "05-03",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "catalogo-filtros-ativos",
+      "viewport": "1440x900",
+      "png": "png/05-03-catalogo-filtros-ativos.png",
+      "html": "html/05-03-catalogo-filtros-ativos.html",
+      "rota": "/?disponiveis=1&ordem=menor-preco",
+      "estado": "Filtro \"Somente disponíveis\" ligado, ordenado por menor preço, botão \"Limpar filtros\" visível",
+      "notas": "Parâmetros de URL ?disponiveis=1&ordem=menor-preco"
+    },
+    {
+      "id": "05-04",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "meus-pedidos-lista",
+      "viewport": "1440x900",
+      "png": "png/05-04-meus-pedidos-lista.png",
+      "html": "html/05-04-meus-pedidos-lista.html",
+      "rota": "/pedidos",
+      "estado": "Lista com 3 pedidos: Aguardando pagamento (#14), Cancelado (#13) e Pago (#12)",
+      "notas": "Sessão semeada; GET /api/pedidos e /api/pedidos/historico simulados; pagamento #12 em ecp.payments.v1"
+    },
+    {
+      "id": "05-05",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "detalhe-pedido-pendente",
+      "viewport": "1440x900",
+      "png": "png/05-05-detalhe-pedido-pendente.png",
+      "html": "html/05-05-detalhe-pedido-pendente.html",
+      "rota": "/pedidos/14",
+      "estado": "Pedido #14 aguardando pagamento, com itens, \"Cancelar pedido\" e \"Pagar\"",
+      "notas": "Sessão semeada; GET /api/pedidos/14 simulado"
+    },
+    {
+      "id": "05-06",
+      "secao": "05 Catálogo e Telas principais",
+      "nome": "catalogo-busca-e-ordenacao",
+      "viewport": "1440x900",
+      "png": "png/05-06-catalogo-busca-e-ordenacao.png",
+      "html": "html/05-06-catalogo-busca-e-ordenacao.html",
+      "rota": "/",
+      "estado": "Busca \"Samsung\" com ordenação \"Menor preço\": 2 resultados, do mais barato ao mais caro",
+      "notas": "Digitar \"Samsung\" em \"Buscar produtos\" e escolher \"Menor preço\" em \"Ordenar por\" (vira ?busca=Samsung&ordem=menor-preco)"
+    },
+    {
+      "id": "06-01",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "catalogo-adicionar-item",
+      "viewport": "1440x900",
+      "png": "png/06-01-catalogo-adicionar-item.png",
+      "html": "html/06-01-catalogo-adicionar-item.html",
+      "rota": "/",
+      "estado": "Depois de clicar \"Adicionar\": botão vira \"Adicionado\" (check) e o selo do carrinho mostra 1",
+      "notas": "Clique em \"Adicionar iPhone 14 ao carrinho\". O temporizador de 1,6 s do rótulo \"Adicionado\" é suspenso só nesta captura · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-02",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "drawer-carrinho-com-itens",
+      "viewport": "1440x900",
+      "png": "png/06-02-drawer-carrinho-com-itens.png",
+      "html": "html/06-02-drawer-carrinho-com-itens.html",
+      "rota": "/",
+      "estado": "Drawer do carrinho com 2 itens (um com desconto), subtotal e \"Finalizar Compra\"",
+      "notas": "Clicar \"Adicionar\" em iPhone 14 e Dell XPS 13 e abrir o botão \"Carrinho\" · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-03",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "modal-entrar",
+      "viewport": "1440x900",
+      "png": "png/06-03-modal-entrar.png",
+      "html": "html/06-03-modal-entrar.html",
+      "rota": "/",
+      "estado": "Modal de acesso na aba \"Entrar\", campos vazios",
+      "notas": "Clicar \"Entrar\" no cabeçalho · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-04",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "modal-criar-conta-preenchido",
+      "viewport": "1440x900",
+      "png": "png/06-04-modal-criar-conta-preenchido.png",
+      "html": "html/06-04-modal-criar-conta-preenchido.html",
+      "rota": "/",
+      "estado": "Modal na aba \"Criar Conta\" com nome, e-mail e senha preenchidos; aviso \"Seus itens continuam salvos.\"",
+      "notas": "Carrinho semeado; abrir Entrar, aba \"Criar Conta\" e digitar os campos (senha fictícia) · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-05",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "checkout-deslogado-pede-acesso",
+      "viewport": "1440x900",
+      "png": "png/06-05-checkout-deslogado-pede-acesso.png",
+      "html": "html/06-05-checkout-deslogado-pede-acesso.html",
+      "rota": "/checkout",
+      "estado": "Checkout sem sessão: modal \"Entre ou crie sua conta para finalizar a compra.\" abre sobre o passo 1",
+      "notas": "Carrinho semeado e nenhuma sessão; o app abre o modal sozinho · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-06",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "checkout-passo-1-revisar-pedido",
+      "viewport": "1440x900",
+      "png": "png/06-06-checkout-passo-1-revisar-pedido.png",
+      "html": "html/06-06-checkout-passo-1-revisar-pedido.html",
+      "rota": "/checkout",
+      "estado": "Passo 1 \"Revise seu pedido\": itens do carrinho, resumo e \"Confirmar pedido\"",
+      "notas": "Sessão e carrinho (2 itens) semeados"
+    },
+    {
+      "id": "06-07",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "checkout-passo-2-pagamento",
+      "viewport": "1440x900",
+      "png": "png/06-07-checkout-passo-2-pagamento.png",
+      "html": "html/06-07-checkout-passo-2-pagamento.html",
+      "rota": "/checkout",
+      "estado": "Passo 2 \"Pagamento\": \"Pedido #15 criado.\", valor a pagar e botão \"Pagar\"",
+      "notas": "Sessão e carrinho semeados; clicar \"Confirmar pedido\" (POST /api/pedidos simulado)"
+    },
+    {
+      "id": "06-08",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "confirmacao-pagamento",
+      "viewport": "1440x900",
+      "png": "png/06-08-confirmacao-pagamento.png",
+      "html": "html/06-08-confirmacao-pagamento.html",
+      "rota": "/checkout",
+      "estado": "Tela \"Pagamento confirmado\" com pill Pago, valor e itens do pedido #15",
+      "notas": "Passo 1 → \"Confirmar pedido\" → \"Pagar R$ 15.899,00\" (POST /api/pagamentos simulado)"
+    },
+    {
+      "id": "06-09",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "modal-cancelar-pedido",
+      "viewport": "1440x900",
+      "png": "png/06-09-modal-cancelar-pedido.png",
+      "html": "html/06-09-modal-cancelar-pedido.html",
+      "rota": "/pedidos",
+      "estado": "Modal \"Cancelar pedido #14?\" com \"Esta ação não pode ser desfeita.\", Manter pedido / Cancelar pedido",
+      "notas": "Em Meus pedidos, clicar \"Cancelar\" no pedido #14 · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "06-10",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "pedido-cancelado-sucesso",
+      "viewport": "1440x900",
+      "png": "png/06-10-pedido-cancelado-sucesso.png",
+      "html": "html/06-10-pedido-cancelado-sucesso.html",
+      "rota": "/pedidos",
+      "estado": "Após confirmar: aviso \"Pedido #14 cancelado.\" e pill Cancelado na lista",
+      "notas": "Cancelar #14 e confirmar (DELETE /api/pedidos/14 simulado; /historico passa a incluir #14)"
+    },
+    {
+      "id": "06-11",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "detalhe-pedido-pago",
+      "viewport": "1440x900",
+      "png": "png/06-11-detalhe-pedido-pago.png",
+      "html": "html/06-11-detalhe-pedido-pago.html",
+      "rota": "/pedidos/12",
+      "estado": "Pedido #12 pago: aviso \"Pago em …\", pagamento #7 e tabela de itens com preço de desconto",
+      "notas": "Sessão e ecp.payments.v1 semeados"
+    },
+    {
+      "id": "06-12",
+      "secao": "06 Fluxos (auth, checkout, confirmação, pedidos)",
+      "nome": "detalhe-pedido-cancelado",
+      "viewport": "1440x900",
+      "png": "png/06-12-detalhe-pedido-cancelado.png",
+      "html": "html/06-12-detalhe-pedido-cancelado.html",
+      "rota": "/pedidos/13",
+      "estado": "Pedido #13 cancelado: pill \"Cancelado\", sem botões de ação",
+      "notas": "Sessão semeada; GET /api/pedidos/historico simulado devolve o pedido #13"
+    },
+    {
+      "id": "07-01",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-carregando",
+      "viewport": "1440x900",
+      "png": "png/07-01-catalogo-carregando.png",
+      "html": "html/07-01-catalogo-carregando.html",
+      "rota": "/",
+      "estado": "Skeletons dos 6 cards enquanto os produtos carregam",
+      "notas": "GET /produtos nunca responde (\"hang\")"
+    },
+    {
+      "id": "07-02",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-erro",
+      "viewport": "1440x900",
+      "png": "png/07-02-catalogo-erro.png",
+      "html": "html/07-02-catalogo-erro.html",
+      "rota": "/",
+      "estado": "AlertBanner de erro \"Não foi possível carregar os produtos.\" com \"Tentar novamente\"",
+      "notas": "GET /produtos responde 500"
+    },
+    {
+      "id": "07-03",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-vazio",
+      "viewport": "1440x900",
+      "png": "png/07-03-catalogo-vazio.png",
+      "html": "html/07-03-catalogo-vazio.html",
+      "rota": "/",
+      "estado": "\"Nenhum produto cadastrado ainda.\"",
+      "notas": "GET /produtos responde lista vazia"
+    },
+    {
+      "id": "07-04",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-sem-resultados",
+      "viewport": "1440x900",
+      "png": "png/07-04-catalogo-sem-resultados.png",
+      "html": "html/07-04-catalogo-sem-resultados.html",
+      "rota": "/?busca=zzzz",
+      "estado": "\"Nenhum produto encontrado.\" com \"Limpar filtros\"",
+      "notas": "Parâmetro de URL ?busca=zzzz"
+    },
+    {
+      "id": "07-05",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-exige-login",
+      "viewport": "1440x900",
+      "png": "png/07-05-catalogo-exige-login.png",
+      "html": "html/07-05-catalogo-exige-login.html",
+      "rota": "/",
+      "estado": "\"Entre na sua conta para ver os produtos.\" (API que ainda exige login)",
+      "notas": "GET /produtos responde 403"
+    },
+    {
+      "id": "07-06",
+      "secao": "07 Estados e erros",
+      "nome": "carrinho-vazio",
+      "viewport": "1440x900",
+      "png": "png/07-06-carrinho-vazio.png",
+      "html": "html/07-06-carrinho-vazio.html",
+      "rota": "/",
+      "estado": "Drawer com \"Seu carrinho está vazio.\" e \"Ver produtos\"",
+      "notas": "Abrir o carrinho sem itens · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-07",
+      "secao": "07 Estados e erros",
+      "nome": "carrinho-item-esgotado",
+      "viewport": "1440x900",
+      "png": "png/07-07-carrinho-item-esgotado.png",
+      "html": "html/07-07-carrinho-item-esgotado.html",
+      "rota": "/",
+      "estado": "Drawer com item sem estoque: \"Produto esgotado. Remova para continuar.\" e \"Finalizar Compra\" desabilitado",
+      "notas": "Carrinho semeado com o Smartwatch (estoque 0 na fixture) · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-08",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-carrinho-vazio",
+      "viewport": "1440x900",
+      "png": "png/07-08-checkout-carrinho-vazio.png",
+      "html": "html/07-08-checkout-carrinho-vazio.html",
+      "rota": "/checkout",
+      "estado": "\"Seu carrinho está vazio.\" na página de checkout",
+      "notas": "Abrir /checkout sem itens no carrinho"
+    },
+    {
+      "id": "07-09",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-falha-pagamento",
+      "viewport": "1440x900",
+      "png": "png/07-09-checkout-falha-pagamento.png",
+      "html": "html/07-09-checkout-falha-pagamento.html",
+      "rota": "/checkout",
+      "estado": "Passo 2 com erro: \"O pagamento não foi concluído. Seu pedido #15 continua salvo.\" e botão \"Tentar novamente\" com borda de erro",
+      "notas": "POST /api/pagamentos responde 500; clicar \"Pagar\""
+    },
+    {
+      "id": "07-10",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-sessao-expirada",
+      "viewport": "1440x900",
+      "png": "png/07-10-checkout-sessao-expirada.png",
+      "html": "html/07-10-checkout-sessao-expirada.html",
+      "rota": "/checkout",
+      "estado": "Passo 2: \"Sua sessão expirou. Faça login novamente para continuar.\" com \"Entrar novamente\"; botão Pagar desabilitado",
+      "notas": "POST /api/pagamentos responde 401 com token salvo (o app marca a sessão como expirada) · O app abre sozinho o modal de login após o 401; a captura fecha o modal (Esc) para mostrar o alerta."
+    },
+    {
+      "id": "07-11",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-processando-pagamento",
+      "viewport": "1440x900",
+      "png": "png/07-11-checkout-processando-pagamento.png",
+      "html": "html/07-11-checkout-processando-pagamento.html",
+      "rota": "/checkout",
+      "estado": "\"Processando pagamento…\" com botão em carregamento (\"Processando…\")",
+      "notas": "POST /api/pagamentos nunca responde (\"hang\"); animações pausadas (spinner estático)"
+    },
+    {
+      "id": "07-12",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-sem-conexao",
+      "viewport": "1440x900",
+      "png": "png/07-12-checkout-sem-conexao.png",
+      "html": "html/07-12-checkout-sem-conexao.html",
+      "rota": "/checkout",
+      "estado": "\"Sem conexão com a loja.\" — o pagamento não foi enviado",
+      "notas": "POST /api/pagamentos falha na rede (abort)"
+    },
+    {
+      "id": "07-13",
+      "secao": "07 Estados e erros",
+      "nome": "checkout-erro-criar-pedido",
+      "viewport": "1440x900",
+      "png": "png/07-13-checkout-erro-criar-pedido.png",
+      "html": "html/07-13-checkout-erro-criar-pedido.html",
+      "rota": "/checkout",
+      "estado": "Passo 1: \"Não foi possível criar o pedido.\" e botão \"Tentar novamente\"",
+      "notas": "POST /api/pedidos responde 500; clicar \"Confirmar pedido\""
+    },
+    {
+      "id": "07-14",
+      "secao": "07 Estados e erros",
+      "nome": "modal-entrar-validacao",
+      "viewport": "1440x900",
+      "png": "png/07-14-modal-entrar-validacao.png",
+      "html": "html/07-14-modal-entrar-validacao.html",
+      "rota": "/",
+      "estado": "Erros inline nos campos: \"Informe seu e-mail.\" e \"Informe sua senha.\"",
+      "notas": "Abrir Entrar e enviar o formulário vazio · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-15",
+      "secao": "07 Estados e erros",
+      "nome": "modal-entrar-credenciais-invalidas",
+      "viewport": "1440x900",
+      "png": "png/07-15-modal-entrar-credenciais-invalidas.png",
+      "html": "html/07-15-modal-entrar-credenciais-invalidas.html",
+      "rota": "/",
+      "estado": "Alerta \"E-mail ou senha incorretos.\" no topo do formulário",
+      "notas": "POST /auth/client responde 401 para a senha digitada · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-16",
+      "secao": "07 Estados e erros",
+      "nome": "modal-criar-conta-email-existente",
+      "viewport": "1440x900",
+      "png": "png/07-16-modal-criar-conta-email-existente.png",
+      "html": "html/07-16-modal-criar-conta-email-existente.html",
+      "rota": "/",
+      "estado": "Erro no campo e-mail: \"Já existe uma conta com este e-mail. Use a aba Entrar.\"",
+      "notas": "POST /client/ responde 400 \"Cliente já existe\" · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-29",
+      "secao": "07 Estados e erros",
+      "nome": "modal-criar-conta-validacao",
+      "viewport": "1440x900",
+      "png": "png/07-29-modal-criar-conta-validacao.png",
+      "html": "html/07-29-modal-criar-conta-validacao.html",
+      "rota": "/",
+      "estado": "Erros inline do cadastro: \"Digite um e-mail válido. Ex.: nome@email.com\" e \"A senha precisa ter pelo menos 8 caracteres.\"",
+      "notas": "Criar Conta com nome \"Ana\", e-mail \"ana\" e senha \"123\" e enviar · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-30",
+      "secao": "07 Estados e erros",
+      "nome": "modal-entrar-sem-conexao",
+      "viewport": "1440x900",
+      "png": "png/07-30-modal-entrar-sem-conexao.png",
+      "html": "html/07-30-modal-entrar-sem-conexao.html",
+      "rota": "/",
+      "estado": "Alerta \"Não foi possível conectar à loja. Verifique sua conexão e tente novamente.\" no modal Entrar",
+      "notas": "POST /auth/client falha na rede (page.route abort) · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-31",
+      "secao": "07 Estados e erros",
+      "nome": "modal-entrar-conta-desativada",
+      "viewport": "1440x900",
+      "png": "png/07-31-modal-entrar-conta-desativada.png",
+      "html": "html/07-31-modal-entrar-conta-desativada.html",
+      "rota": "/",
+      "estado": "Alerta \"Esta conta está desativada.\" no modal Entrar",
+      "notas": "POST /auth/client responde 401 com texto contendo \"desativado\" · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-17",
+      "secao": "07 Estados e erros",
+      "nome": "pedidos-carregando",
+      "viewport": "1440x900",
+      "png": "png/07-17-pedidos-carregando.png",
+      "html": "html/07-17-pedidos-carregando.html",
+      "rota": "/pedidos",
+      "estado": "Três skeletons de pedido",
+      "notas": "Sessão semeada; GET /api/pedidos nunca responde"
+    },
+    {
+      "id": "07-18",
+      "secao": "07 Estados e erros",
+      "nome": "pedidos-vazio",
+      "viewport": "1440x900",
+      "png": "png/07-18-pedidos-vazio.png",
+      "html": "html/07-18-pedidos-vazio.html",
+      "rota": "/pedidos",
+      "estado": "\"Você ainda não tem pedidos.\" com \"Ver produtos\"",
+      "notas": "GET /api/pedidos responde lista vazia"
+    },
+    {
+      "id": "07-19",
+      "secao": "07 Estados e erros",
+      "nome": "pedidos-erro",
+      "viewport": "1440x900",
+      "png": "png/07-19-pedidos-erro.png",
+      "html": "html/07-19-pedidos-erro.html",
+      "rota": "/pedidos",
+      "estado": "\"Não foi possível carregar seus pedidos.\" com \"Tentar novamente\"",
+      "notas": "GET /api/pedidos responde 500"
+    },
+    {
+      "id": "07-20",
+      "secao": "07 Estados e erros",
+      "nome": "pedidos-exige-login",
+      "viewport": "1440x900",
+      "png": "png/07-20-pedidos-exige-login.png",
+      "html": "html/07-20-pedidos-exige-login.html",
+      "rota": "/pedidos",
+      "estado": "\"Entre para ver seus pedidos.\" com Entrar / Criar conta",
+      "notas": "Abrir /pedidos sem sessão"
+    },
+    {
+      "id": "07-21",
+      "secao": "07 Estados e erros",
+      "nome": "pedidos-sessao-expirada",
+      "viewport": "1440x900",
+      "png": "png/07-21-pedidos-sessao-expirada.png",
+      "html": "html/07-21-pedidos-sessao-expirada.html",
+      "rota": "/pedidos",
+      "estado": "Aviso de sessão expirada em Meus pedidos, com \"Entrar novamente\"",
+      "notas": "ecp.auth.v1 com token de exp vencido (o app detecta ao abrir)"
+    },
+    {
+      "id": "07-22",
+      "secao": "07 Estados e erros",
+      "nome": "catalogo-sessao-expirada-global",
+      "viewport": "1440x900",
+      "png": "png/07-22-catalogo-sessao-expirada-global.png",
+      "html": "html/07-22-catalogo-sessao-expirada-global.html",
+      "rota": "/",
+      "estado": "Aviso global de sessão expirada acima do catálogo (com botão de fechar)",
+      "notas": "ecp.auth.v1 com token vencido; rota fora de /checkout e /pedidos"
+    },
+    {
+      "id": "07-23",
+      "secao": "07 Estados e erros",
+      "nome": "modal-cancelar-erro",
+      "viewport": "1440x900",
+      "png": "png/07-23-modal-cancelar-erro.png",
+      "html": "html/07-23-modal-cancelar-erro.html",
+      "rota": "/pedidos",
+      "estado": "Modal de cancelamento com \"Não foi possível cancelar o pedido.\"",
+      "notas": "DELETE /api/pedidos/14 responde 500 · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-24",
+      "secao": "07 Estados e erros",
+      "nome": "modal-cancelar-sessao-expirada",
+      "viewport": "1440x900",
+      "png": "png/07-24-modal-cancelar-sessao-expirada.png",
+      "html": "html/07-24-modal-cancelar-sessao-expirada.html",
+      "rota": "/pedidos",
+      "estado": "Modal de cancelamento com aviso de sessão expirada (\"O pedido não foi cancelado.\")",
+      "notas": "DELETE /api/pedidos/14 responde 401 · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-25",
+      "secao": "07 Estados e erros",
+      "nome": "pedido-nao-encontrado",
+      "viewport": "1440x900",
+      "png": "png/07-25-pedido-nao-encontrado.png",
+      "html": "html/07-25-pedido-nao-encontrado.html",
+      "rota": "/pedidos/999",
+      "estado": "\"Não encontramos este pedido.\" com \"Tentar novamente\"",
+      "notas": "GET /api/pedidos/999 responde 404"
+    },
+    {
+      "id": "07-26",
+      "secao": "07 Estados e erros",
+      "nome": "pagina-nao-encontrada",
+      "viewport": "1440x900",
+      "png": "png/07-26-pagina-nao-encontrada.png",
+      "html": "html/07-26-pagina-nao-encontrada.html",
+      "rota": "/rota-inexistente",
+      "estado": "\"Página não encontrada.\" com \"Ir para o catálogo\"",
+      "notas": "Abrir uma rota que não existe"
+    },
+    {
+      "id": "07-27",
+      "secao": "07 Estados e erros",
+      "nome": "card-produto-hover",
+      "viewport": "1440x900",
+      "png": "png/07-27-card-produto-hover.png",
+      "html": "html/07-27-card-produto-hover.html",
+      "rota": "/",
+      "estado": "Card do produto com hover (borda mais forte e sombra elevada)",
+      "notas": "Mouse parado sobre o card do iPhone 14 · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "07-28",
+      "secao": "07 Estados e erros",
+      "nome": "botao-adicionar-foco-teclado",
+      "viewport": "1440x900",
+      "png": "png/07-28-botao-adicionar-foco-teclado.png",
+      "html": "html/07-28-botao-adicionar-foco-teclado.html",
+      "rota": "/",
+      "estado": "Botão \"Adicionar\" com anel de foco de 2px (navegação por teclado)",
+      "notas": "Foco por teclado no primeiro botão Adicionar · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "08-01",
+      "secao": "08 Mobile",
+      "nome": "catalogo-mobile",
+      "viewport": "390x844",
+      "png": "png/08-01-catalogo-mobile.png",
+      "html": "html/08-01-catalogo-mobile.html",
+      "rota": "/",
+      "estado": "Catálogo em 1 coluna, filtros recolhidos atrás do botão \"Filtros\"",
+      "notas": "Viewport 390x844"
+    },
+    {
+      "id": "08-02",
+      "secao": "08 Mobile",
+      "nome": "catalogo-filtros-abertos-mobile",
+      "viewport": "390x844",
+      "png": "png/08-02-catalogo-filtros-abertos-mobile.png",
+      "html": "html/08-02-catalogo-filtros-abertos-mobile.html",
+      "rota": "/",
+      "estado": "Painel de filtros expandido",
+      "notas": "Tocar em \"Filtros\""
+    },
+    {
+      "id": "08-03",
+      "secao": "08 Mobile",
+      "nome": "drawer-carrinho-mobile",
+      "viewport": "390x844",
+      "png": "png/08-03-drawer-carrinho-mobile.png",
+      "html": "html/08-03-drawer-carrinho-mobile.html",
+      "rota": "/",
+      "estado": "Drawer do carrinho em tela cheia com 2 itens",
+      "notas": "Carrinho semeado; tocar em \"Carrinho\" · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "08-04",
+      "secao": "08 Mobile",
+      "nome": "modal-entrar-mobile",
+      "viewport": "390x844",
+      "png": "png/08-04-modal-entrar-mobile.png",
+      "html": "html/08-04-modal-entrar-mobile.html",
+      "rota": "/",
+      "estado": "Modal de acesso como folha inferior (bottom sheet)",
+      "notas": "Tocar em \"Entrar\" · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "08-05",
+      "secao": "08 Mobile",
+      "nome": "checkout-passo-1-mobile",
+      "viewport": "390x844",
+      "png": "png/08-05-checkout-passo-1-mobile.png",
+      "html": "html/08-05-checkout-passo-1-mobile.html",
+      "rota": "/checkout",
+      "estado": "Passo 1 em coluna única",
+      "notas": "Sessão e carrinho semeados"
+    },
+    {
+      "id": "08-06",
+      "secao": "08 Mobile",
+      "nome": "checkout-passo-2-mobile",
+      "viewport": "390x844",
+      "png": "png/08-06-checkout-passo-2-mobile.png",
+      "html": "html/08-06-checkout-passo-2-mobile.html",
+      "rota": "/checkout",
+      "estado": "Passo 2 \"Pagamento\" em coluna única",
+      "notas": "Clicar \"Confirmar pedido\""
+    },
+    {
+      "id": "08-07",
+      "secao": "08 Mobile",
+      "nome": "checkout-falha-pagamento-mobile",
+      "viewport": "390x844",
+      "png": "png/08-07-checkout-falha-pagamento-mobile.png",
+      "html": "html/08-07-checkout-falha-pagamento-mobile.html",
+      "rota": "/checkout",
+      "estado": "Falha de pagamento no mobile",
+      "notas": "POST /api/pagamentos responde 500"
+    },
+    {
+      "id": "08-08",
+      "secao": "08 Mobile",
+      "nome": "confirmacao-pagamento-mobile",
+      "viewport": "390x844",
+      "png": "png/08-08-confirmacao-pagamento-mobile.png",
+      "html": "html/08-08-confirmacao-pagamento-mobile.html",
+      "rota": "/checkout",
+      "estado": "Pagamento confirmado no mobile",
+      "notas": "Confirmar pedido e pagar"
+    },
+    {
+      "id": "08-09",
+      "secao": "08 Mobile",
+      "nome": "meus-pedidos-mobile",
+      "viewport": "390x844",
+      "png": "png/08-09-meus-pedidos-mobile.png",
+      "html": "html/08-09-meus-pedidos-mobile.html",
+      "rota": "/pedidos",
+      "estado": "Lista de pedidos em cartões empilhados",
+      "notas": "Sessão e pagamento semeados"
+    },
+    {
+      "id": "08-10",
+      "secao": "08 Mobile",
+      "nome": "modal-cancelar-mobile",
+      "viewport": "390x844",
+      "png": "png/08-10-modal-cancelar-mobile.png",
+      "html": "html/08-10-modal-cancelar-mobile.html",
+      "rota": "/pedidos",
+      "estado": "Modal de cancelamento como folha inferior",
+      "notas": "Tocar em \"Cancelar\" no pedido #14 · PNG da janela (overlay), não da página inteira."
+    },
+    {
+      "id": "08-11",
+      "secao": "08 Mobile",
+      "nome": "sessao-expirada-pedidos-mobile",
+      "viewport": "390x844",
+      "png": "png/08-11-sessao-expirada-pedidos-mobile.png",
+      "html": "html/08-11-sessao-expirada-pedidos-mobile.html",
+      "rota": "/pedidos",
+      "estado": "Aviso de sessão expirada no mobile",
+      "notas": "Token vencido em ecp.auth.v1"
+    },
+    {
+      "id": "12-01",
+      "secao": "12 Protótipos e Handoff",
+      "nome": "design-system-tokens",
+      "viewport": "1440x900",
+      "png": "png/12-01-design-system-tokens.png",
+      "html": "html/12-01-design-system-tokens.html",
+      "rota": "/design-system",
+      "estado": "Seção Tokens da página /design-system (cores, tipografia, espaçamento, raios, elevação, grid)",
+      "notas": "Abrir /design-system; PNG recorta a seção #tokens (o HTML guarda a página inteira) · PNG recortado no elemento #tokens; o HTML guarda a página inteira."
+    },
+    {
+      "id": "12-02",
+      "secao": "12 Protótipos e Handoff",
+      "nome": "design-system-componentes",
+      "viewport": "1440x900",
+      "png": "png/12-02-design-system-componentes.png",
+      "html": "html/12-02-design-system-componentes.html",
+      "rota": "/design-system",
+      "estado": "Seção Componentes: Button, InputField, ProductCard, StatusPill, AlertBanner, Stepper, QuantityStepper em todos os estados",
+      "notas": "Abrir /design-system; PNG recorta a seção #componentes (estados hover/foco usam data-force) · PNG recortado no elemento #componentes; o HTML guarda a página inteira."
+    },
+    {
+      "id": "12-03",
+      "secao": "12 Protótipos e Handoff",
+      "nome": "design-system-padroes",
+      "viewport": "1440x900",
+      "png": "png/12-03-design-system-padroes.png",
+      "html": "html/12-03-design-system-padroes.html",
+      "rota": "/design-system",
+      "estado": "Seção Padrões de tela: carrinho vazio, confirmação de cancelamento e pagamento",
+      "notas": "Abrir /design-system; PNG recorta a seção #padroes · PNG recortado no elemento #padroes; o HTML guarda a página inteira."
+    }
+  ],
+  "referencias_sem_imagem": [
+    {
+      "id": "10-01",
+      "secao": "10 Teste de usuário",
+      "nome": "T1 — Buscar produto e montar carrinho",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": null,
+      "estado": "Resultados do teste de usuário: [X]",
+      "notas": "Telas de apoio: 05-01, 06-01, 06-02. Taxa de conclusão [X] · tempo [X] · erros [X] · clareza [X]."
+    },
+    {
+      "id": "10-02",
+      "secao": "10 Teste de usuário",
+      "nome": "T2 — Ir ao checkout deslogado, autenticar e conferir itens",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": null,
+      "estado": "Resultados do teste de usuário: [X]",
+      "notas": "Telas de apoio: 06-05, 06-03, 06-06. Taxa de conclusão [X] · tempo [X] · erros [X] · clareza [X]."
+    },
+    {
+      "id": "10-03",
+      "secao": "10 Teste de usuário",
+      "nome": "T3 — Pagar e interpretar o alerta de sessão expirada",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": null,
+      "estado": "Resultados do teste de usuário: [X]",
+      "notas": "Telas de apoio: 06-07, 07-10, 06-08. Taxa de conclusão [X] · tempo [X] · erros [X] · clareza [X]."
+    },
+    {
+      "id": "10-04",
+      "secao": "10 Teste de usuário",
+      "nome": "T4 — Consultar e cancelar pedido",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": null,
+      "estado": "Resultados do teste de usuário: [X]",
+      "notas": "Telas de apoio: 05-04, 06-09, 06-10. Taxa de conclusão [X] · tempo [X] · erros [X] · clareza [X]."
+    },
+    {
+      "id": "11-01",
+      "secao": "11 Antes vs. Depois",
+      "nome": "catalogo-antes-depois",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": "/",
+      "estado": "Catálogo: antes vs. depois",
+      "notas": "Sem imagem do \"Antes\" (ver README). \"Depois\" = 05-01. Métricas [X]."
+    },
+    {
+      "id": "11-02",
+      "secao": "11 Antes vs. Depois",
+      "nome": "checkout-pagamento-antes-depois",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": "/checkout",
+      "estado": "Checkout passo 2: antes vs. depois",
+      "notas": "Sem imagem do \"Antes\" (ver README). \"Depois\" = 06-07. Métricas [X]."
+    },
+    {
+      "id": "11-03",
+      "secao": "11 Antes vs. Depois",
+      "nome": "meus-pedidos-antes-depois",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": "/pedidos",
+      "estado": "Meus pedidos: antes vs. depois",
+      "notas": "Sem imagem do \"Antes\" (ver README). \"Depois\" = 05-04. Métricas [X]."
+    },
+    {
+      "id": "11-04",
+      "secao": "11 Antes vs. Depois",
+      "nome": "sessao-expirada-antes-depois",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": "/checkout",
+      "estado": "Sessão expirada no checkout: antes vs. depois",
+      "notas": "Sem imagem do \"Antes\" (ver README). \"Depois\" = 07-10. Métricas [X]."
+    },
+    {
+      "id": "11-05",
+      "secao": "11 Antes vs. Depois",
+      "nome": "cancelar-pedido-antes-depois",
+      "viewport": "1440x900",
+      "png": null,
+      "html": null,
+      "rota": "/pedidos",
+      "estado": "Modal de cancelamento: antes vs. depois",
+      "notas": "Sem imagem do \"Antes\" (ver README). \"Depois\" = 06-09. Métricas [X]."
+    }
+  ],
+  "nao_capturaveis": [
+    {
+      "item": "Imagens de produto",
+      "motivo": "O front não renderiza imagem de produto: o ProductCard e o carrinho só têm texto, pills e preço, e a API não devolve campo de imagem. O único <img> do app é o favicon.svg do cabeçalho (local). Nada foi inventado."
+    },
+    {
+      "item": "Lista aberta do \"Ordenar por\"",
+      "motivo": "É um <select> nativo; o navegador desenha a lista fora do DOM e ela não aparece em screenshot nem no HTML. A ordenação aparece nas telas 05-03 e 05-06 pelo resultado."
+    },
+    {
+      "item": "Hover e foco nos HTMLs",
+      "motivo": "Pseudo-estados de CSS não são serializáveis no HTML estático. Foram forçados por interação só em 07-27 (hover), 07-28 (foco por teclado) e em /design-system (data-force)."
+    },
+    {
+      "item": "Pagamento \"Pago\" vindo da API",
+      "motivo": "A API não expõe o status Pago: o front guarda a resposta do pagamento em ecp.payments.v1 (registro local) e mostra \"Pago\" a partir dela. As telas 05-04, 06-08 e 06-11 mostram exatamente isso, sem integração inventada."
+    },
+    {
+      "item": "Seção 11 — imagens do \"Antes\"",
+      "motivo": "Não existe commit anterior a um redesenho (ver README). Entradas 11-xx ficam como referência, sem imagem; métricas [X]."
+    },
+    {
+      "item": "Seção 10 — resultados do teste de usuário",
+      "motivo": "O teste não foi aplicado; docs/TESTE_USUARIO.md tem a tabela em branco. Todas as métricas ficam [X]."
+    }
+  ]
+}
