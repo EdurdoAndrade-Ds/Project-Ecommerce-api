@@ -1,0 +1,2983 @@
+{
+  "descricao": "Areas clicaveis por tela, em pixels CSS do frame (origem no canto superior esquerdo do PNG). PNG real = 2x.",
+  "gerado_por": "docs/teste-maze/gerar-hotspots.js",
+  "telas": {
+    "05-01": {
+      "nome": "catalogo-visitante",
+      "uso": "T1 inicio",
+      "png": "telas/05-01-catalogo-visitante.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1482,
+      "hotspots": [
+        {
+          "id": "05-01-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-01-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-01-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "05-01-04",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "05-01-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": "05-06"
+        },
+        {
+          "id": "05-01-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": "05-03"
+        },
+        {
+          "id": "05-01-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "05-01-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "05-01-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-11",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": "06-01-completa",
+          "ajuste_estudo": "prototipo.json leva a 06-01 (janela de 900 px, sem o botao do Dell); no estudo (T1) leva a captura de pagina inteira"
+        },
+        {
+          "id": "05-01-12",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-13",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-14",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-15",
+          "rotulo": "Adicionar iPad Air ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-16",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-01-17",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 431,
+          "y": 1232,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "05-01-18",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 757,
+          "y": 1232,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "05-01-19",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 1428,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-01": {
+      "nome": "catalogo-adicionar-item",
+      "uso": "T1 apoio (catalogo logo depois de Adicionar, janela de 900 px: o Dell fica fora do quadro)",
+      "png": "telas/06-01-catalogo-adicionar-item.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-01-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "06-01-04",
+          "rotulo": "Carrinho de compras, 1 item",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "06-01-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": "05-06"
+        },
+        {
+          "id": "06-01-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-11",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-12",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-13",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        }
+      ]
+    },
+    "06-02": {
+      "nome": "drawer-carrinho-com-itens",
+      "uso": "T1 fim / T2 inicio",
+      "png": "telas/06-02-drawer-carrinho-com-itens.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-02-01",
+          "rotulo": "Fechar carrinho",
+          "tipo": "botão",
+          "x": 1380,
+          "y": 9.5,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-02",
+          "rotulo": "Remover item",
+          "tipo": "botão",
+          "x": 1025,
+          "y": 140,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-03",
+          "rotulo": "Aumentar quantidade",
+          "tipo": "botão",
+          "x": 1101,
+          "y": 140,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-04",
+          "rotulo": "Remover iPhone 14",
+          "tipo": "botão",
+          "x": 1296.09,
+          "y": 140,
+          "largura": 119.91,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-05",
+          "rotulo": "Remover item",
+          "tipo": "botão",
+          "x": 1025,
+          "y": 277,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-06",
+          "rotulo": "Aumentar quantidade",
+          "tipo": "botão",
+          "x": 1101,
+          "y": 277,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-07",
+          "rotulo": "Remover Dell XPS 13",
+          "tipo": "botão",
+          "x": 1296.09,
+          "y": 277,
+          "largura": 119.91,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-02-08",
+          "rotulo": "Finalizar Compra",
+          "tipo": "botão",
+          "x": 1024,
+          "y": 764,
+          "largura": 392,
+          "altura": 48,
+          "destino": "06-05"
+        },
+        {
+          "id": "06-02-09",
+          "rotulo": "Continuar comprando",
+          "tipo": "botão",
+          "x": 1024,
+          "y": 828,
+          "largura": 392,
+          "altura": 48,
+          "destino": "05-02"
+        }
+      ]
+    },
+    "05-03": {
+      "nome": "catalogo-filtros-ativos",
+      "uso": "T1 apoio (filtro)",
+      "png": "telas/05-03-catalogo-filtros-ativos.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1144,
+      "hotspots": [
+        {
+          "id": "05-03-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-03-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-03-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "05-03-04",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "05-03-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": "05-06"
+        },
+        {
+          "id": "05-03-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-03-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-03-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-11",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-12",
+          "rotulo": "Adicionar iPad Air ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-13",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-14",
+          "rotulo": "Limpar filtros",
+          "tipo": "botão",
+          "x": 105,
+          "y": 602,
+          "largura": 252,
+          "altura": 48,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-03-15",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-16",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-17",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 893.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-03-18",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 1090,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "05-06": {
+      "nome": "catalogo-busca-e-ordenacao",
+      "uso": "T1 apoio (busca)",
+      "png": "telas/05-06-catalogo-busca-e-ordenacao.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "05-06-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-06-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-06-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "05-06-04",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "05-06-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-06-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-06-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-11",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-12",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 558.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-06-13",
+          "rotulo": "Limpar filtros",
+          "tipo": "botão",
+          "x": 105,
+          "y": 602,
+          "largura": 252,
+          "altura": 48,
+          "destino": "05-01"
+        },
+        {
+          "id": "05-06-14",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "07-06": {
+      "nome": "carrinho-vazio",
+      "uso": "T1 apoio (carrinho vazio)",
+      "png": "telas/07-06-carrinho-vazio.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "07-06-01",
+          "rotulo": "Fechar carrinho",
+          "tipo": "botão",
+          "x": 1380,
+          "y": 9.5,
+          "largura": 44,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "07-06-02",
+          "rotulo": "Ver produtos",
+          "tipo": "botão",
+          "x": 1152.08,
+          "y": 288,
+          "largura": 135.84,
+          "altura": 48,
+          "destino": "05-01"
+        }
+      ]
+    },
+    "06-05": {
+      "nome": "checkout-deslogado-pede-acesso",
+      "uso": "T2 (login sobre o checkout)",
+      "png": "telas/06-05-checkout-deslogado-pede-acesso.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-05-01",
+          "rotulo": "Fechar",
+          "tipo": "botão",
+          "x": 884,
+          "y": 149.75,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-05-02",
+          "rotulo": "Aba Entrar",
+          "tipo": "aba",
+          "x": 524,
+          "y": 232.25,
+          "largura": 196,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-05-03",
+          "rotulo": "Aba Criar Conta",
+          "tipo": "aba",
+          "x": 720,
+          "y": 232.25,
+          "largura": 196,
+          "altura": 44,
+          "destino": "06-04"
+        },
+        {
+          "id": "06-05-04",
+          "rotulo": "E-mail",
+          "tipo": "campo",
+          "x": 520,
+          "y": 450.25,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-05-05",
+          "rotulo": "Senha",
+          "tipo": "campo",
+          "x": 520,
+          "y": 570.25,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-05-06",
+          "rotulo": "Mostrar senha",
+          "tipo": "botão",
+          "x": 876,
+          "y": 574.25,
+          "largura": 40,
+          "altura": 40,
+          "destino": null
+        },
+        {
+          "id": "06-05-07",
+          "rotulo": "Enviar: Entrar",
+          "tipo": "botão",
+          "x": 520,
+          "y": 634.25,
+          "largura": 400,
+          "altura": 48,
+          "destino": "06-06"
+        },
+        {
+          "id": "06-05-08",
+          "rotulo": "Criar conta",
+          "tipo": "botão",
+          "x": 756.13,
+          "y": 698.25,
+          "largura": 75.05,
+          "altura": 44,
+          "destino": "06-04"
+        }
+      ]
+    },
+    "06-06": {
+      "nome": "checkout-passo-1-revisar-pedido",
+      "uso": "T2",
+      "png": "telas/06-06-checkout-passo-1-revisar-pedido.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-06-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-06-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-06-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-06-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-06-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "06-06-06",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-06-07",
+          "rotulo": "Editar carrinho",
+          "tipo": "botão",
+          "x": 766.31,
+          "y": 278,
+          "largura": 134.02,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "06-06-08",
+          "rotulo": "Confirmar pedido",
+          "tipo": "botão",
+          "x": 756.16,
+          "y": 540,
+          "largura": 169.17,
+          "altura": 48,
+          "destino": "06-07"
+        },
+        {
+          "id": "06-06-09",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-03": {
+      "nome": "modal-entrar",
+      "uso": "T3 (modal Entrar) / T2 apoio",
+      "png": "telas/06-03-modal-entrar.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-03-01",
+          "rotulo": "Fechar",
+          "tipo": "botão",
+          "x": 884,
+          "y": 218,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-03-02",
+          "rotulo": "Aba Entrar",
+          "tipo": "aba",
+          "x": 524,
+          "y": 282,
+          "largura": 196,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-03-03",
+          "rotulo": "Aba Criar Conta",
+          "tipo": "aba",
+          "x": 720,
+          "y": 282,
+          "largura": 196,
+          "altura": 44,
+          "destino": "06-04"
+        },
+        {
+          "id": "06-03-04",
+          "rotulo": "E-mail",
+          "tipo": "campo",
+          "x": 520,
+          "y": 382,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-03-05",
+          "rotulo": "Senha",
+          "tipo": "campo",
+          "x": 520,
+          "y": 502,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-03-06",
+          "rotulo": "Mostrar senha",
+          "tipo": "botão",
+          "x": 876,
+          "y": 506,
+          "largura": 40,
+          "altura": 40,
+          "destino": null
+        },
+        {
+          "id": "06-03-07",
+          "rotulo": "Enviar: Entrar",
+          "tipo": "botão",
+          "x": 520,
+          "y": 566,
+          "largura": 400,
+          "altura": 48,
+          "destino": "06-08",
+          "ajuste_estudo": "prototipo.json leva a 05-02; no estudo (T3) o login depois da sessao expirada leva ao pagamento confirmado"
+        },
+        {
+          "id": "06-03-08",
+          "rotulo": "Criar conta",
+          "tipo": "botão",
+          "x": 756.13,
+          "y": 630,
+          "largura": 75.05,
+          "altura": 44,
+          "destino": "06-04"
+        }
+      ]
+    },
+    "06-04": {
+      "nome": "modal-criar-conta-preenchido",
+      "uso": "T2 apoio (Criar Conta)",
+      "png": "telas/06-04-modal-criar-conta-preenchido.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-04-01",
+          "rotulo": "Fechar",
+          "tipo": "botão",
+          "x": 884,
+          "y": 135,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-04-02",
+          "rotulo": "Aba Entrar",
+          "tipo": "aba",
+          "x": 524,
+          "y": 199,
+          "largura": 196,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "06-04-03",
+          "rotulo": "Aba Criar Conta",
+          "tipo": "aba",
+          "x": 720,
+          "y": 199,
+          "largura": 196,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-04-04",
+          "rotulo": "Nome",
+          "tipo": "campo",
+          "x": 520,
+          "y": 373,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-04-05",
+          "rotulo": "E-mail",
+          "tipo": "campo",
+          "x": 520,
+          "y": 465,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-04-06",
+          "rotulo": "Senha",
+          "tipo": "campo",
+          "x": 520,
+          "y": 557,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-04-07",
+          "rotulo": "Mostrar senha",
+          "tipo": "botão",
+          "x": 876,
+          "y": 561,
+          "largura": 40,
+          "altura": 40,
+          "destino": null
+        },
+        {
+          "id": "06-04-08",
+          "rotulo": "Enviar: Criar conta",
+          "tipo": "botão",
+          "x": 520,
+          "y": 649,
+          "largura": 400,
+          "altura": 48,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-04-09",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 747.92,
+          "y": 713,
+          "largura": 41.02,
+          "altura": 44,
+          "destino": "06-03"
+        }
+      ]
+    },
+    "07-14": {
+      "nome": "modal-entrar-validacao",
+      "uso": "T2 apoio (validacao do login)",
+      "png": "telas/07-14-modal-entrar-validacao.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "07-14-01",
+          "rotulo": "Fechar",
+          "tipo": "botão",
+          "x": 884,
+          "y": 204,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-14-02",
+          "rotulo": "Aba Entrar",
+          "tipo": "aba",
+          "x": 524,
+          "y": 268,
+          "largura": 196,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-14-03",
+          "rotulo": "Aba Criar Conta",
+          "tipo": "aba",
+          "x": 720,
+          "y": 268,
+          "largura": 196,
+          "altura": 44,
+          "destino": "06-04"
+        },
+        {
+          "id": "07-14-04",
+          "rotulo": "E-mail",
+          "tipo": "campo",
+          "x": 520,
+          "y": 368,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "07-14-05",
+          "rotulo": "Senha",
+          "tipo": "campo",
+          "x": 520,
+          "y": 488,
+          "largura": 400,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "07-14-06",
+          "rotulo": "Mostrar senha",
+          "tipo": "botão",
+          "x": 876,
+          "y": 492,
+          "largura": 40,
+          "altura": 40,
+          "destino": null
+        },
+        {
+          "id": "07-14-07",
+          "rotulo": "Enviar: Entrar",
+          "tipo": "botão",
+          "x": 520,
+          "y": 580,
+          "largura": 400,
+          "altura": 48,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-14-08",
+          "rotulo": "Criar conta",
+          "tipo": "botão",
+          "x": 756.13,
+          "y": 644,
+          "largura": 75.05,
+          "altura": 44,
+          "destino": "06-04"
+        }
+      ]
+    },
+    "06-07": {
+      "nome": "checkout-passo-2-pagamento",
+      "uso": "T2 fim / T3 inicio",
+      "png": "telas/06-07-checkout-passo-2-pagamento.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-07-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-07-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-07-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-07-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-07-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "06-07-06",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-07-07",
+          "rotulo": "Pagar R$ 15.899,00",
+          "tipo": "botão",
+          "x": 691.03,
+          "y": 552,
+          "largura": 209.3,
+          "altura": 48,
+          "destino": "07-10",
+          "ajuste_estudo": "prototipo.json leva a 06-08 (sucesso) ou 07-10 (401); no estudo (T3) o Pagar leva a sessao expirada"
+        },
+        {
+          "id": "06-07-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "07-10": {
+      "nome": "checkout-sessao-expirada",
+      "uso": "T3",
+      "png": "telas/07-10-checkout-sessao-expirada.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 964,
+      "hotspots": [
+        {
+          "id": "07-10-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "07-10-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "07-10-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "07-10-04",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "07-10-05",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-10-06",
+          "rotulo": "Entrar novamente",
+          "tipo": "botão",
+          "x": 154,
+          "y": 629,
+          "largura": 154.05,
+          "altura": 44,
+          "destino": "06-03",
+          "ajuste_estudo": "prototipo.json leva a 06-07 apos o login; no estudo (T3) abre o login (06-03) e o login leva a 06-08"
+        },
+        {
+          "id": "07-10-07",
+          "rotulo": "Pagar R$ 15.899,00",
+          "tipo": "botão",
+          "x": 691.03,
+          "y": 714,
+          "largura": 209.3,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "07-10-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 910,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-08": {
+      "nome": "confirmacao-pagamento",
+      "uso": "T3 fim",
+      "png": "telas/06-08-confirmacao-pagamento.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1030,
+      "hotspots": [
+        {
+          "id": "06-08-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-08-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-08-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-08-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-08-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "06-08-06",
+          "rotulo": "Ver meus pedidos",
+          "tipo": "link",
+          "x": 527.69,
+          "y": 805,
+          "largura": 172.48,
+          "altura": 48,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-08-07",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 712.17,
+          "y": 805,
+          "largura": 200.14,
+          "altura": 48,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-08-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 976,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "07-09": {
+      "nome": "checkout-falha-pagamento",
+      "uso": "T3 apoio (falha de pagamento)",
+      "png": "telas/07-09-checkout-falha-pagamento.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 908,
+      "hotspots": [
+        {
+          "id": "07-09-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-09-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-09-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "07-09-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-09-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "07-09-06",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-09-07",
+          "rotulo": "Tentar novamente",
+          "tipo": "botão",
+          "x": 700.92,
+          "y": 658,
+          "largura": 199.41,
+          "altura": 48,
+          "destino": "06-08"
+        },
+        {
+          "id": "07-09-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 854,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "07-11": {
+      "nome": "checkout-processando-pagamento",
+      "uso": "T3 apoio (processando)",
+      "png": "telas/07-11-checkout-processando-pagamento.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 908,
+      "hotspots": [
+        {
+          "id": "07-11-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-11-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-11-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "07-11-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-11-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "07-11-06",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-11-07",
+          "rotulo": "Processando…",
+          "tipo": "botão",
+          "x": 725.17,
+          "y": 658,
+          "largura": 175.16,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "07-11-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 854,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "07-12": {
+      "nome": "checkout-sem-conexao",
+      "uso": "T3 apoio (sem conexao)",
+      "png": "telas/07-12-checkout-sem-conexao.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 908,
+      "hotspots": [
+        {
+          "id": "07-12-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-12-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "07-12-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "07-12-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-12-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "07-12-06",
+          "rotulo": "Continuar comprando",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 182.27,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "07-12-07",
+          "rotulo": "Tentar novamente",
+          "tipo": "botão",
+          "x": 700.92,
+          "y": 658,
+          "largura": 199.41,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "07-12-08",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 854,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "05-02": {
+      "nome": "catalogo-logado-com-carrinho",
+      "uso": "T4 inicio",
+      "png": "telas/05-02-catalogo-logado-com-carrinho.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1538,
+      "hotspots": [
+        {
+          "id": "05-02-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-02-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-02-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "05-02-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "05-02-05",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "05-02-06",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-07",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-08",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-02-09",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": null
+        },
+        {
+          "id": "05-02-10",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-11",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-12",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-13",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-14",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-15",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-16",
+          "rotulo": "Adicionar iPad Air ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-17",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "05-02-18",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 431,
+          "y": 1288,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "05-02-19",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 757,
+          "y": 1288,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "05-02-20",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 1484,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "05-04": {
+      "nome": "meus-pedidos-lista",
+      "uso": "T4",
+      "png": "telas/05-04-meus-pedidos-lista.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "05-04-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-04-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-04-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "05-04-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "05-04-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "05-04-06",
+          "rotulo": "Ver detalhes do pedido 14",
+          "tipo": "link",
+          "x": 1057.41,
+          "y": 250,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": "05-05"
+        },
+        {
+          "id": "05-04-07",
+          "rotulo": "Pagar pedido 14",
+          "tipo": "link",
+          "x": 1159.06,
+          "y": 250,
+          "largura": 73.31,
+          "altura": 44,
+          "destino": "06-07"
+        },
+        {
+          "id": "05-04-08",
+          "rotulo": "Cancelar pedido 14",
+          "tipo": "botão",
+          "x": 1240.38,
+          "y": 250,
+          "largura": 94.63,
+          "altura": 44,
+          "destino": "06-09"
+        },
+        {
+          "id": "05-04-09",
+          "rotulo": "Ver detalhes do pedido 13",
+          "tipo": "link",
+          "x": 1241.34,
+          "y": 368,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": "06-12"
+        },
+        {
+          "id": "05-04-10",
+          "rotulo": "Ver detalhes do pedido 12",
+          "tipo": "link",
+          "x": 1241.34,
+          "y": 498,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": "06-11"
+        },
+        {
+          "id": "05-04-11",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-09": {
+      "nome": "modal-cancelar-pedido",
+      "uso": "T4",
+      "png": "telas/06-09-modal-cancelar-pedido.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-09-01",
+          "rotulo": "Fechar",
+          "tipo": "botão",
+          "x": 884,
+          "y": 323.75,
+          "largura": 44,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-09-02",
+          "rotulo": "Manter pedido",
+          "tipo": "botão",
+          "x": 603.88,
+          "y": 528.25,
+          "largura": 147.39,
+          "altura": 48,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-09-03",
+          "rotulo": "Cancelar pedido",
+          "tipo": "botão",
+          "x": 759.27,
+          "y": 528.25,
+          "largura": 160.73,
+          "altura": 48,
+          "destino": "06-10"
+        }
+      ]
+    },
+    "06-10": {
+      "nome": "pedido-cancelado-sucesso",
+      "uso": "T4 fim",
+      "png": "telas/06-10-pedido-cancelado-sucesso.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-10-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-10-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-10-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-10-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-10-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "06-10-06",
+          "rotulo": "Fechar aviso",
+          "tipo": "botão",
+          "x": 1307,
+          "y": 230,
+          "largura": 44,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-10-07",
+          "rotulo": "Ver detalhes do pedido 14",
+          "tipo": "link",
+          "x": 1241.34,
+          "y": 336,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-10-08",
+          "rotulo": "Ver detalhes do pedido 13",
+          "tipo": "link",
+          "x": 1241.34,
+          "y": 454,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": "06-12"
+        },
+        {
+          "id": "06-10-09",
+          "rotulo": "Ver detalhes do pedido 12",
+          "tipo": "link",
+          "x": 1241.34,
+          "y": 584,
+          "largura": 93.66,
+          "altura": 44,
+          "destino": "06-11"
+        },
+        {
+          "id": "06-10-10",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "05-05": {
+      "nome": "detalhe-pedido-pendente",
+      "uso": "T4 apoio (detalhe do pedido pendente)",
+      "png": "telas/05-05-detalhe-pedido-pendente.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "05-05-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-05-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "05-05-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "05-05-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "05-05-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "05-05-06",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 127.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "05-05-07",
+          "rotulo": "Cancelar pedido",
+          "tipo": "botão",
+          "x": 497.06,
+          "y": 578,
+          "largura": 160.73,
+          "altura": 48,
+          "destino": "06-09"
+        },
+        {
+          "id": "05-05-08",
+          "rotulo": "Pagar R$ 9.498,00",
+          "tipo": "link",
+          "x": 669.8,
+          "y": 578,
+          "largura": 178.2,
+          "altura": 48,
+          "destino": "06-07"
+        },
+        {
+          "id": "05-05-09",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-11": {
+      "nome": "detalhe-pedido-pago",
+      "uso": "T4 apoio (pedido pago)",
+      "png": "telas/06-11-detalhe-pedido-pago.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-11-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-11-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-11-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-11-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-11-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "06-11-06",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 127.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-11-07",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-12": {
+      "nome": "detalhe-pedido-cancelado",
+      "uso": "T4 apoio (pedido cancelado)",
+      "png": "telas/06-12-detalhe-pedido-cancelado.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 900,
+      "hotspots": [
+        {
+          "id": "06-12-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-12-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-02"
+        },
+        {
+          "id": "06-12-03",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 410.17,
+          "y": 10,
+          "largura": 125.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-12-04",
+          "rotulo": "Sair",
+          "tipo": "botão",
+          "x": 1144.59,
+          "y": 10,
+          "largura": 86.38,
+          "altura": 44,
+          "destino": null
+        },
+        {
+          "id": "06-12-05",
+          "rotulo": "Carrinho de compras, 0 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "07-06"
+        },
+        {
+          "id": "06-12-06",
+          "rotulo": "Meus pedidos",
+          "tipo": "link",
+          "x": 80,
+          "y": 113,
+          "largura": 127.16,
+          "altura": 44,
+          "destino": "05-04"
+        },
+        {
+          "id": "06-12-07",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 846,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ]
+    },
+    "06-01-completa": {
+      "nome": "catalogo-adicionar-iphone-pagina-inteira",
+      "uso": "T1: catalogo depois de Adicionar iPhone 14 (carrinho com 1 item), pagina inteira com o botao do Dell XPS 13 visivel",
+      "png": "telas/06-01-completa.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1510,
+      "hotspots": [
+        {
+          "id": "06-01-completa-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01-completa-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01-completa-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "06-01-completa-04",
+          "rotulo": "Carrinho de compras, 1 item",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": null,
+          "ajuste_estudo": "o selo mostra 1 item e o drawer (06-02) mostra 2; sem destino aqui, o participante precisa clicar em Adicionar do Dell XPS 13 antes (T1 tem 3 cliques)"
+        },
+        {
+          "id": "06-01-completa-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": "05-06"
+        },
+        {
+          "id": "06-01-completa-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-completa-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-completa-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01-completa-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-11",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-12",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-13",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-14",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 921.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": "06-01b-dell-adicionado"
+        },
+        {
+          "id": "06-01-completa-15",
+          "rotulo": "Adicionar iPad Air ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 921.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-16",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 921.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01-completa-17",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 431,
+          "y": 1260,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "06-01-completa-18",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 757,
+          "y": 1260,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "06-01-completa-19",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 1456,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ],
+      "origem": "captura real: clique em \"Adicionar iPhone 14 ao carrinho\" (tools/figma-staging/capture-t1.mjs); pagina inteira; fora do manifest"
+    },
+    "06-01b-dell-adicionado": {
+      "nome": "catalogo-adicionar-dell-pagina-inteira",
+      "uso": "T1: catalogo depois de Adicionar iPhone 14 e Adicionar Dell XPS 13 (carrinho com 2 itens), pagina inteira",
+      "png": "telas/06-01b-dell-adicionado.png",
+      "viewport": "1440x900",
+      "largura": 1440,
+      "altura": 1538,
+      "hotspots": [
+        {
+          "id": "06-01b-dell-adicionado-01",
+          "rotulo": "E-Commerce Platform, página inicial",
+          "tipo": "link",
+          "x": 80,
+          "y": 10,
+          "largura": 213.75,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01b-dell-adicionado-02",
+          "rotulo": "Catálogo",
+          "tipo": "link",
+          "x": 317.75,
+          "y": 10,
+          "largura": 88.42,
+          "altura": 44,
+          "destino": "05-01"
+        },
+        {
+          "id": "06-01b-dell-adicionado-03",
+          "rotulo": "Entrar",
+          "tipo": "botão",
+          "x": 1155.95,
+          "y": 10,
+          "largura": 75.02,
+          "altura": 44,
+          "destino": "06-03"
+        },
+        {
+          "id": "06-01b-dell-adicionado-04",
+          "rotulo": "Carrinho de compras, 2 itens",
+          "tipo": "botão",
+          "x": 1238.97,
+          "y": 10,
+          "largura": 121.03,
+          "altura": 44,
+          "destino": "06-02"
+        },
+        {
+          "id": "06-01b-dell-adicionado-05",
+          "rotulo": "Buscar produtos",
+          "tipo": "campo",
+          "x": 406,
+          "y": 241,
+          "largura": 682,
+          "altura": 48,
+          "destino": "05-06"
+        },
+        {
+          "id": "06-01b-dell-adicionado-06",
+          "rotulo": "Ordenar por",
+          "tipo": "seletor",
+          "x": 1104,
+          "y": 241,
+          "largura": 256,
+          "altura": 48,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01b-dell-adicionado-07",
+          "rotulo": "Somente disponíveis",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 318,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01b-dell-adicionado-08",
+          "rotulo": "Com desconto",
+          "tipo": "caixa de seleção",
+          "x": 105,
+          "y": 414,
+          "largura": 20,
+          "altura": 20,
+          "destino": "05-03"
+        },
+        {
+          "id": "06-01b-dell-adicionado-09",
+          "rotulo": "Mínimo",
+          "tipo": "campo",
+          "x": 105,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-10",
+          "rotulo": "Máximo",
+          "tipo": "campo",
+          "x": 237,
+          "y": 530,
+          "largura": 120,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-11",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-12",
+          "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-13",
+          "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 586.88,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-14",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "tipo": "botão",
+          "x": 431,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-15",
+          "rotulo": "Adicionar iPad Air ao carrinho",
+          "tipo": "botão",
+          "x": 757,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-16",
+          "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+          "tipo": "botão",
+          "x": 1083,
+          "y": 949.75,
+          "largura": 252,
+          "altura": 48,
+          "destino": null
+        },
+        {
+          "id": "06-01b-dell-adicionado-17",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 431,
+          "y": 1288,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "06-01b-dell-adicionado-18",
+          "rotulo": "Esgotado",
+          "tipo": "botão",
+          "x": 757,
+          "y": 1288,
+          "largura": 252,
+          "altura": 48,
+          "destino": null,
+          "desabilitado": true
+        },
+        {
+          "id": "06-01b-dell-adicionado-19",
+          "rotulo": "Design System",
+          "tipo": "link",
+          "x": 1261.05,
+          "y": 1484,
+          "largura": 98.95,
+          "altura": 44,
+          "destino": null
+        }
+      ],
+      "origem": "captura real: cliques em \"Adicionar iPhone 14\" e \"Adicionar Dell XPS 13\" (tools/figma-staging/capture-t1.mjs); pagina inteira; fora do manifest"
+    }
+  }
+}
