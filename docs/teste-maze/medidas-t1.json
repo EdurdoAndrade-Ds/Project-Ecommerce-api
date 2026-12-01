@@ -1,0 +1,396 @@
+{
+  "06-01-completa": {
+    "largura": 1440,
+    "altura": 1510,
+    "itens": [
+      {
+        "rotulo": "E-Commerce Platform, página inicial",
+        "tipo": "link",
+        "x": 80,
+        "y": 10,
+        "largura": 213.75,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Catálogo",
+        "tipo": "link",
+        "x": 317.75,
+        "y": 10,
+        "largura": 88.421875,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Entrar",
+        "tipo": "botão",
+        "x": 1155.953125,
+        "y": 10,
+        "largura": 75.015625,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Carrinho de compras, 1 item",
+        "tipo": "botão",
+        "x": 1238.96875,
+        "y": 10,
+        "largura": 121.03125,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Somente disponíveis",
+        "tipo": "caixa de seleção",
+        "x": 105,
+        "y": 318,
+        "largura": 20,
+        "altura": 20,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Com desconto",
+        "tipo": "caixa de seleção",
+        "x": 105,
+        "y": 414,
+        "largura": 20,
+        "altura": 20,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Mínimo",
+        "tipo": "campo",
+        "x": 105,
+        "y": 530,
+        "largura": 120,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Máximo",
+        "tipo": "campo",
+        "x": 237,
+        "y": 530,
+        "largura": 120,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Buscar produtos",
+        "tipo": "campo",
+        "x": 406,
+        "y": 241,
+        "largura": 682,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Ordenar por",
+        "tipo": "seletor",
+        "x": 1104,
+        "y": 241,
+        "largura": 256,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar iPhone 14 ao carrinho",
+        "tipo": "botão",
+        "x": 431,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+        "tipo": "botão",
+        "x": 757,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+        "tipo": "botão",
+        "x": 1083,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+        "tipo": "botão",
+        "x": 431,
+        "y": 921.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar iPad Air ao carrinho",
+        "tipo": "botão",
+        "x": 757,
+        "y": 921.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+        "tipo": "botão",
+        "x": 1083,
+        "y": 921.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Esgotado",
+        "tipo": "botão",
+        "x": 431,
+        "y": 1260,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": true,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Esgotado",
+        "tipo": "botão",
+        "x": 757,
+        "y": 1260,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": true,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Design System",
+        "tipo": "link",
+        "x": 1261.046875,
+        "y": 1456,
+        "largura": 98.953125,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": false
+      }
+    ],
+    "logado": false
+  },
+  "06-01b-dell-adicionado": {
+    "largura": 1440,
+    "altura": 1538,
+    "itens": [
+      {
+        "rotulo": "E-Commerce Platform, página inicial",
+        "tipo": "link",
+        "x": 80,
+        "y": 10,
+        "largura": 213.75,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Catálogo",
+        "tipo": "link",
+        "x": 317.75,
+        "y": 10,
+        "largura": 88.421875,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Entrar",
+        "tipo": "botão",
+        "x": 1155.953125,
+        "y": 10,
+        "largura": 75.015625,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Carrinho de compras, 2 itens",
+        "tipo": "botão",
+        "x": 1238.96875,
+        "y": 10,
+        "largura": 121.03125,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": true
+      },
+      {
+        "rotulo": "Somente disponíveis",
+        "tipo": "caixa de seleção",
+        "x": 105,
+        "y": 318,
+        "largura": 20,
+        "altura": 20,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Com desconto",
+        "tipo": "caixa de seleção",
+        "x": 105,
+        "y": 414,
+        "largura": 20,
+        "altura": 20,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Mínimo",
+        "tipo": "campo",
+        "x": 105,
+        "y": 530,
+        "largura": 120,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Máximo",
+        "tipo": "campo",
+        "x": 237,
+        "y": 530,
+        "largura": 120,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Buscar produtos",
+        "tipo": "campo",
+        "x": 406,
+        "y": 241,
+        "largura": 682,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Ordenar por",
+        "tipo": "seletor",
+        "x": 1104,
+        "y": 241,
+        "largura": 256,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar iPhone 14 ao carrinho",
+        "tipo": "botão",
+        "x": 431,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Samsung Galaxy S23 ao carrinho",
+        "tipo": "botão",
+        "x": 757,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar MacBook Pro 14\" ao carrinho",
+        "tipo": "botão",
+        "x": 1083,
+        "y": 586.875,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+        "tipo": "botão",
+        "x": 431,
+        "y": 949.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar iPad Air ao carrinho",
+        "tipo": "botão",
+        "x": 757,
+        "y": 949.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Adicionar Samsung Galaxy Tab S8 ao carrinho",
+        "tipo": "botão",
+        "x": 1083,
+        "y": 949.75,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": false,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Esgotado",
+        "tipo": "botão",
+        "x": 431,
+        "y": 1288,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": true,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Esgotado",
+        "tipo": "botão",
+        "x": 757,
+        "y": 1288,
+        "largura": 252,
+        "altura": 48,
+        "desabilitado": true,
+        "cabecalho": false
+      },
+      {
+        "rotulo": "Design System",
+        "tipo": "link",
+        "x": 1261.046875,
+        "y": 1484,
+        "largura": 98.953125,
+        "altura": 44,
+        "desabilitado": false,
+        "cabecalho": false
+      }
+    ],
+    "logado": false
+  }
+}

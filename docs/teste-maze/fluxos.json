@@ -10,11 +10,16 @@
         {
           "tela": "05-01",
           "rotulo": "Adicionar iPhone 14 ao carrinho",
-          "destino": "06-01"
+          "destino": "06-01-completa"
         },
         {
-          "tela": "06-01",
-          "rotulo": "Carrinho de compras, 1 item",
+          "tela": "06-01-completa",
+          "rotulo": "Adicionar Dell XPS 13 ao carrinho",
+          "destino": "06-01b-dell-adicionado"
+        },
+        {
+          "tela": "06-01b-dell-adicionado",
+          "rotulo": "Carrinho de compras, 2 itens",
           "destino": "06-02"
         }
       ]

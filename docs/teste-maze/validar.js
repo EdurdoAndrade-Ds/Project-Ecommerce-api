@@ -10,6 +10,12 @@ const falha = (m) => { erros++; console.error('ERRO ' + m); };
 const fora = {};
 for (const [id, t] of Object.entries(H)) {
   if (!fs.existsSync(path.join(__dirname, t.png))) falha(`${id}: PNG ${t.png} ausente`);
+  else {
+    // O PNG tem de ter o dobro do frame (escala 2): cabecalho PNG, largura em 16..19 e altura em 20..23.
+    const b = fs.readFileSync(path.join(__dirname, t.png));
+    const pw = b.readUInt32BE(16), ph = b.readUInt32BE(20);
+    if (pw !== t.largura * 2 || ph !== t.altura * 2) falha(`${id}: PNG ${pw}x${ph} nao e o dobro do frame ${t.largura}x${t.altura}`);
+  }
   for (const h of t.hotspots) {
     const destinos = [h.destino].filter(Boolean);
     for (const d of destinos) if (!H[d]) (fora[d] = fora[d] || []).push(`${id} "${h.rotulo}"`);
@@ -19,6 +25,13 @@ for (const [id, t] of Object.entries(H)) {
 console.log('Destinos fora das telas do kit:');
 for (const [d, o] of Object.entries(fora)) console.log(`  ${d}: ${o.length} area(s), ex.: ${o.slice(0, 2).join('; ')}`);
 if (!Object.keys(fora).length) console.log('  nenhum');
+
+// Telas proprias do kit (capturas fora do manifest) precisam dizer de onde vieram.
+for (const [id, t] of Object.entries(H)) if (/^06-01(-completa|b-)/.test(id) && !t.origem) falha(`${id}: falta o campo origem (captura propria)`);
+// T1 tem de ter 3 cliques: Adicionar iPhone 14, Adicionar Dell XPS 13 e Carrinho.
+const t1 = F.find((m) => m.id === 'T1');
+if (!t1 || t1.cliques.length !== 3) falha(`T1 deve ter 3 cliques, tem ${t1 ? t1.cliques.length : 0}`);
+else if (!/iPhone 14/.test(t1.cliques[0].rotulo) || !/Dell XPS 13/.test(t1.cliques[1].rotulo) || !/^Carrinho/.test(t1.cliques[2].rotulo)) falha('T1: os cliques devem ser iPhone 14, Dell XPS 13 e Carrinho, nessa ordem');
 
 for (const m of F) {
   let atual = m.tela_inicial;

@@ -20,7 +20,7 @@ const SAIDA = __dirname;
 // Telas usadas no estudo (todas confirmadas no manifest.json). "usos" diz de que tarefa cada uma participa.
 const TELAS = {
   '05-01': 'T1 inicio',
-  '06-01': 'T1',
+  '06-01': 'T1 apoio (catalogo logo depois de Adicionar, janela de 900 px: o Dell fica fora do quadro)',
   '06-02': 'T1 fim / T2 inicio',
   '05-03': 'T1 apoio (filtro)',
   '05-06': 'T1 apoio (busca)',
@@ -45,12 +45,29 @@ const TELAS = {
   '06-12': 'T4 apoio (pedido cancelado)',
 };
 
+// Capturas proprias do kit (tools/figma-staging/capture-t1.mjs): nao estao no manifest nem tem HTML.
+// As medidas das areas clicaveis vem de medidas-t1.json, gravado pela propria captura.
+const CAPTURAS = {
+  '06-01-completa': { nome: 'catalogo-adicionar-iphone-pagina-inteira', uso: 'T1: catalogo depois de Adicionar iPhone 14 (carrinho com 1 item), pagina inteira com o botao do Dell XPS 13 visivel', origem: 'captura real: clique em "Adicionar iPhone 14 ao carrinho" (tools/figma-staging/capture-t1.mjs); pagina inteira; fora do manifest' },
+  '06-01b-dell-adicionado': { nome: 'catalogo-adicionar-dell-pagina-inteira', uso: 'T1: catalogo depois de Adicionar iPhone 14 e Adicionar Dell XPS 13 (carrinho com 2 itens), pagina inteira', origem: 'captura real: cliques em "Adicionar iPhone 14" e "Adicionar Dell XPS 13" (tools/figma-staging/capture-t1.mjs); pagina inteira; fora do manifest' },
+};
+
 // Regras de destino. Primeiro as da tela, depois as globais. re = regex no rotulo; n = n-esima ocorrencia (0..)
 // do mesmo rotulo na tela (em ordem de leitura); ajuste = motivo de o destino do estudo diferir do prototipo.json.
 // Sem regra = clique que o prototipo nao leva a lugar nenhum (destino null).
 const POR_TELA = {
   '05-01': [
-    { re: /^Adicionar iPhone 14/, destino: '06-01' },
+    { re: /^Adicionar iPhone 14/, destino: '06-01-completa', ajuste: 'prototipo.json leva a 06-01 (janela de 900 px, sem o botao do Dell); no estudo (T1) leva a captura de pagina inteira' },
+    { re: /^Buscar/, destino: '05-06' },
+    { re: /^(Somente disponíveis|Com desconto|Ordenar por)/, destino: '05-03' },
+  ],
+  '06-01-completa': [
+    { re: /^Adicionar Dell XPS 13/, destino: '06-01b-dell-adicionado' },
+    { re: /^Carrinho de compras/, destino: null, ajuste: 'o selo mostra 1 item e o drawer (06-02) mostra 2; sem destino aqui, o participante precisa clicar em Adicionar do Dell XPS 13 antes (T1 tem 3 cliques)' },
+    { re: /^Buscar/, destino: '05-06' },
+    { re: /^(Somente disponíveis|Com desconto|Ordenar por)/, destino: '05-03' },
+  ],
+  '06-01b-dell-adicionado': [
     { re: /^Buscar/, destino: '05-06' },
     { re: /^(Somente disponíveis|Com desconto|Ordenar por)/, destino: '05-03' },
   ],
@@ -127,7 +144,8 @@ const FLUXOS = [
     tela_inicial: '05-01', tela_sucesso: '06-02',
     cliques: [
       { tela: '05-01', rotulo: 'Adicionar iPhone 14 ao carrinho' },
-      { tela: '06-01', rotulo: 'Carrinho de compras, 1 item' },
+      { tela: '06-01-completa', rotulo: 'Adicionar Dell XPS 13 ao carrinho' },
+      { tela: '06-01b-dell-adicionado', rotulo: 'Carrinho de compras, 2 itens' },
     ],
   },
   {
@@ -225,15 +243,26 @@ async function medir(browser, tela, viewport, alturaPng) {
     telas: {},
   };
   const r2 = (n) => Math.round(n * 100) / 100;
-  for (const [id, uso] of Object.entries(TELAS)) {
-    const t = manifest.telas.find((x) => x.id === id);
-    if (!t || !t.png || !t.html) throw new Error(`tela ${id} ausente no manifest`);
-    for (const f of [t.png, t.html]) if (!fs.existsSync(path.join(PACOTE, f))) throw new Error(`arquivo ausente: ${f}`);
-    const buf = fs.readFileSync(path.join(PACOTE, t.png));
+  const medidasT1 = fs.existsSync(path.join(SAIDA, 'medidas-t1.json')) ? JSON.parse(fs.readFileSync(path.join(SAIDA, 'medidas-t1.json'), 'utf8')) : {};
+  const todas = [...Object.entries(TELAS).map(([id, uso]) => [id, uso, null]), ...Object.entries(CAPTURAS).map(([id, c]) => [id, c.uso, c])];
+  for (const [id, uso, propria] of todas) {
+    let t, buf, itens, logado;
+    if (propria) {
+      // captura propria: PNG ja esta em telas/; medidas vem de medidas-t1.json (rode capture-t1.mjs se faltar)
+      t = { nome: propria.nome, png: `telas/${id}.png`, viewport: '1440x900' };
+      if (!fs.existsSync(path.join(SAIDA, t.png)) || !medidasT1[id]) throw new Error(`captura ${id} ausente: rode node tools/figma-staging/capture-t1.mjs`);
+      buf = fs.readFileSync(path.join(SAIDA, t.png));
+      ({ itens, logado } = medidasT1[id]);
+    } else {
+      t = manifest.telas.find((x) => x.id === id);
+      if (!t || !t.png || !t.html) throw new Error(`tela ${id} ausente no manifest`);
+      for (const f of [t.png, t.html]) if (!fs.existsSync(path.join(PACOTE, f))) throw new Error(`arquivo ausente: ${f}`);
+      buf = fs.readFileSync(path.join(PACOTE, t.png));
+      fs.copyFileSync(path.join(PACOTE, t.png), path.join(SAIDA, 'telas', path.basename(t.png)));
+    }
     const pw = buf.readUInt32BE(16) / 2;
     const ph = buf.readUInt32BE(20) / 2;
-    fs.copyFileSync(path.join(PACOTE, t.png), path.join(SAIDA, 'telas', path.basename(t.png)));
-    const { itens, logado } = await medir(browser, t, t.viewport, ph);
+    if (!propria) ({ itens, logado } = await medir(browser, t, t.viewport, ph));
     const cont = {};
     const hotspots = [];
     for (const it of itens) {
@@ -259,6 +288,7 @@ async function medir(browser, tela, viewport, alturaPng) {
       nome: t.nome, uso, png: `telas/${path.basename(t.png)}`, viewport: t.viewport,
       largura: pw, altura: ph, hotspots: hotspots.map(({ id: hid, ...r }) => ({ id: hid, ...r })),
     };
+    if (propria) resultado.telas[id].origem = propria.origem;
     console.log(`${id} ${t.nome}: ${hotspots.length} areas, quadro ${pw}x${ph}`);
   }
   await browser.close();
