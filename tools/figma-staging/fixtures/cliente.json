@@ -1,0 +1,5 @@
+{
+  "login": { "username": "ana@teste.com", "senha": "senha1234" },
+  "sessao": { "id": 1, "username": "ana@teste.com" },
+  "perfil": { "name": "Ana", "username": "ana@teste.com", "email": "ana@teste.com", "phone": null, "address": null, "city": null, "state": null, "cep": null }
+}

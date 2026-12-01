@@ -1,0 +1,222 @@
+[
+  {
+    "de": "05-01",
+    "gatilho": "Clicar \"Adicionar\" em um card (CatalogPage → CartContext.add)",
+    "para": "06-01"
+  },
+  {
+    "de": "06-01",
+    "gatilho": "Clicar no botão \"Carrinho\" do cabeçalho (UIContext.openCart)",
+    "para": "06-02"
+  },
+  {
+    "de": "05-01",
+    "gatilho": "Clicar \"Entrar\" no cabeçalho (UIContext.openAuth)",
+    "para": "06-03"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Clicar na aba \"Criar Conta\"",
+    "para": "06-04"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Enviar com e-mail/senha válidos (AuthContext.login) e fechar o modal",
+    "para": "05-02"
+  },
+  {
+    "de": "06-04",
+    "gatilho": "Enviar \"Criar conta\" (AuthContext.register → login) e fechar o modal",
+    "para": "05-02"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Enviar formulário vazio",
+    "para": "07-14"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Enviar credenciais incorretas (401)",
+    "para": "07-15"
+  },
+  {
+    "de": "06-04",
+    "gatilho": "Enviar e-mail já cadastrado (400 \"Cliente já existe\")",
+    "para": "07-16"
+  },
+  {
+    "de": "06-02",
+    "gatilho": "Clicar \"Finalizar Compra\" sem sessão (navigate /checkout; o modal abre sozinho)",
+    "para": "06-05"
+  },
+  {
+    "de": "06-02",
+    "gatilho": "Clicar \"Finalizar Compra\" com sessão (navigate /checkout)",
+    "para": "06-06"
+  },
+  {
+    "de": "06-02",
+    "gatilho": "Clicar \"Continuar comprando\" (closeCart)",
+    "para": "05-02"
+  },
+  {
+    "de": "05-01",
+    "gatilho": "Abrir o carrinho sem itens",
+    "para": "07-06"
+  },
+  {
+    "de": "06-05",
+    "gatilho": "Entrar com sucesso no modal (retorna ao checkout)",
+    "para": "06-06"
+  },
+  {
+    "de": "06-06",
+    "gatilho": "Clicar \"Confirmar pedido\" (POST /api/pedidos)",
+    "para": "06-07"
+  },
+  {
+    "de": "06-06",
+    "gatilho": "Clicar \"Confirmar pedido\" e a API falha (500)",
+    "para": "07-13"
+  },
+  {
+    "de": "06-06",
+    "gatilho": "Clicar \"Editar carrinho\" (UIContext.openCart)",
+    "para": "06-02"
+  },
+  {
+    "de": "06-07",
+    "gatilho": "Clicar \"Pagar R$ …\" com sucesso (POST /api/pagamentos → navigate /pedidos/:id/confirmacao)",
+    "para": "06-08"
+  },
+  {
+    "de": "06-07",
+    "gatilho": "Clicar \"Pagar\" e a API responde 500",
+    "para": "07-09"
+  },
+  {
+    "de": "06-07",
+    "gatilho": "Clicar \"Pagar\" e a API responde 401/403",
+    "para": "07-10"
+  },
+  {
+    "de": "06-07",
+    "gatilho": "Clicar \"Pagar\" e a rede falha",
+    "para": "07-12"
+  },
+  {
+    "de": "06-07",
+    "gatilho": "Clicar \"Pagar\" e a resposta demora",
+    "para": "07-11"
+  },
+  {
+    "de": "07-09",
+    "gatilho": "Clicar \"Tentar novamente\" e o pagamento é aceito",
+    "para": "06-08"
+  },
+  {
+    "de": "07-10",
+    "gatilho": "Clicar \"Entrar novamente\" e entrar com sucesso",
+    "para": "06-07"
+  },
+  {
+    "de": "06-08",
+    "gatilho": "Clicar \"Ver meus pedidos\"",
+    "para": "05-04"
+  },
+  {
+    "de": "06-08",
+    "gatilho": "Clicar \"Continuar comprando\"",
+    "para": "05-01"
+  },
+  {
+    "de": "05-02",
+    "gatilho": "Clicar \"Meus pedidos\" no cabeçalho",
+    "para": "05-04"
+  },
+  {
+    "de": "05-04",
+    "gatilho": "Clicar \"Detalhes\" no pedido #14",
+    "para": "05-05"
+  },
+  {
+    "de": "05-04",
+    "gatilho": "Clicar \"Detalhes\" no pedido #12",
+    "para": "06-11"
+  },
+  {
+    "de": "05-04",
+    "gatilho": "Clicar \"Cancelar\" no pedido #14",
+    "para": "06-09"
+  },
+  {
+    "de": "05-04",
+    "gatilho": "Clicar \"Pagar\" no pedido #14 (navigate /checkout?pedido=14)",
+    "para": "06-07"
+  },
+  {
+    "de": "05-05",
+    "gatilho": "Clicar \"Cancelar pedido\"",
+    "para": "06-09"
+  },
+  {
+    "de": "06-09",
+    "gatilho": "Clicar \"Cancelar pedido\" e confirmar (DELETE)",
+    "para": "06-10"
+  },
+  {
+    "de": "06-09",
+    "gatilho": "Confirmar e a API responde 500",
+    "para": "07-23"
+  },
+  {
+    "de": "06-09",
+    "gatilho": "Confirmar e a API responde 401/403",
+    "para": "07-24"
+  },
+  {
+    "de": "06-09",
+    "gatilho": "Clicar \"Manter pedido\" ou Esc",
+    "para": "05-04"
+  },
+  {
+    "de": "05-01",
+    "gatilho": "Digitar no campo de busca / marcar filtros (parâmetros de URL)",
+    "para": "05-03"
+  },
+  {
+    "de": "05-01",
+    "gatilho": "Digitar \"Samsung\" na busca e escolher \"Menor preço\" (parâmetros busca e ordem)",
+    "para": "05-06"
+  },
+  {
+    "de": "05-03",
+    "gatilho": "Busca sem resultado",
+    "para": "07-04"
+  },
+  {
+    "de": "05-04",
+    "gatilho": "Clicar \"Detalhes\" no pedido #13 (cancelado)",
+    "para": "06-12"
+  },
+  {
+    "de": "06-04",
+    "gatilho": "Enviar cadastro com e-mail ou senha inválidos (validação no cliente)",
+    "para": "07-29"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Enviar login e a rede falha",
+    "para": "07-30"
+  },
+  {
+    "de": "06-03",
+    "gatilho": "Enviar login de conta desativada (401 \"desativado\")",
+    "para": "07-31"
+  },
+  {
+    "de": "05-01",
+    "gatilho": "Rodapé: \"Design System\"",
+    "para": "12-01"
+  }
+]

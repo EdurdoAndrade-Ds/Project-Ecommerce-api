@@ -1,0 +1,29 @@
+{
+  "pedidos": [
+    {
+      "id": 12, "clienteId": 1, "total": 9899.1,
+      "itens": [
+        { "produtoId": 4, "nomeProduto": "Dell XPS 13", "quantidade": 1, "precoUnitario": 10999.0, "discountPrice": 9899.1, "precoPago": 9899.1 }
+      ]
+    },
+    {
+      "id": 13, "clienteId": 1, "total": 3499.0,
+      "itens": [
+        { "produtoId": 8, "nomeProduto": "Smartwatch Apple Watch Series 8", "quantidade": 1, "precoUnitario": 3499.0, "discountPrice": 3499.0, "precoPago": 3499.0 }
+      ]
+    },
+    {
+      "id": 14, "clienteId": 1, "total": 9498.0,
+      "itens": [
+        { "produtoId": 5, "nomeProduto": "iPad Air", "quantidade": 1, "precoUnitario": 4999.0, "discountPrice": 4999.0, "precoPago": 4999.0 },
+        { "produtoId": 6, "nomeProduto": "Samsung Galaxy Tab S8", "quantidade": 1, "precoUnitario": 4499.0, "discountPrice": 4499.0, "precoPago": 4499.0 }
+      ]
+    }
+  ],
+  "cancelados": [13],
+  "pagamentos": [
+    { "id": 7, "pedidoId": 12, "valor": 9899.1, "dataPagamento": "2026-03-09T14:32:00-03:00", "clienteId": 1 }
+  ],
+  "proximoPedidoId": 15,
+  "proximoPagamentoId": 8
+}
