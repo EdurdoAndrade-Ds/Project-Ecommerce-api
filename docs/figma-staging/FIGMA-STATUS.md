@@ -2,37 +2,24 @@
 
 Última atualização: 2026-12-01 · Branch: `claude-figma-transferencia` (base: `claude-figma-staging-ecommerce`, 63 telas com PNG)
 
-## Situação: BLOQUEADO POR LIMITE DO MCP DO FIGMA (nada foi escrito no Figma)
+## Situação: RETOMADO (plano student liberou o MCP em 2026-12-01)
 
-- Arquivo Figma: https://www.figma.com/design/TTU1J84wNgt60UcMCaavuC (chave `TTU1J84wNgt60UcMCaavuC`)
-- Conta: plano **Starter** ("Eduardo Andrade's team", `team::1348733087192806897`, assento Full, admin). O outro plano ("Projeto Integrador", estudante) só tem assento View.
-- A primeira chamada de leitura/escrita (`use_figma`, só leitura: páginas, coleções e estilos) voltou com:
-  `You've reached the Figma MCP tool call limit on the Starter plan.`
-- Conforme a regra do orçamento, **parei no primeiro erro de limite**, sem nova tentativa e sem loop.
+- Arquivo Figma: https://www.figma.com/design/TTU1J84wNgt60UcMCaavuC (chave `TTU1J84wNgt60UcMCaavuC`), equipe "Eduardo Andrade's team" (`team::1348733087192806897`, tier student).
+- Sessão MCP do Figma criada; o limite deixou de bloquear depois do upgrade do plano.
+- Upload de PNG funciona via `upload_assets` + POST em `mcp.figma.com`. O ambiente da sessão precisou liberar esse host (ambiente "Portfólio UX (BookWise e E-Commerce)", só `mcp.figma.com`).
 
-## Chamadas ao MCP do Figma gastas nesta sessão
+## Progresso por fase (E-Commerce)
 
-| Fase | Chamada | Resultado |
+| Fase | Estado | Chamadas MCP |
 |---|---|---|
-| Pré-voo | `whoami` | ok (plano Starter) |
-| Pré-voo | `create_session` (arquivo do E-Commerce) | ok |
-| Pré-voo | `get_figma_skill` (figma-use) | ok |
-| Pré-voo | `use_figma` (leitura de teste) | **erro de limite** |
-| Fase 1 a 5 | — | 0 chamadas, nada iniciado |
+| Pré-voo (whoami, sessão, skill, leituras bloqueadas) | feito | 8 antes do upgrade |
+| Fase 1 fundação | **feita**: variáveis `color/text/subtle` e `color/border/strong`; estilos de texto Display, Título 1 a 3, Corpo, Apoio, Preço; estilos de sombra card/raised/overlay; StatusPill "Disponível" e "Aguardando pagamento"; Stepper com 2 passos (Pedido, Pagamento); AlertBanner com tom Informação | whoami + 4 leituras/escritas |
+| Fase 3 demais telas | **feita**: 63 frames `id nome` nas seções 05, 06, 07, 08 e 12 (página 3), PNG como preenchimento de camada travada `PNG referência id`; quadros de texto 09 (ligações), 10 (4, com `[X]`) e 11 (5, sem "Antes" real) | 1 criação + 2 `upload_assets` |
+| Fase 4 protótipo | **feita**: 44 ligações do `prototipo.json`, cada uma como retângulo "Gatilho → destino" (ON_CLICK, NAVIGATE) no canto superior esquerdo do frame de origem; 0 pendentes, todos os destinos existem; ponto de partida 05-01 | 1 |
+| Fase 2 telas nativas | em andamento | — |
+| Fase 5 conferência | pendente | — |
 
-Total: 4 chamadas (3 ok, 1 bloqueada).
-
-## Onde retomar
-
-Próxima sessão, quando o limite zerar ou o plano mudar:
-1. `whoami`, depois uma leitura simples; se limite de novo, parar.
-2. **Fase 1 (E-Commerce):** inspecionar o arquivo e conferir os componentes da página 2 (Button, InputField, StatusPill, ProductCard, AlertBanner, Navbar, CartItem, Stepper) contra `components.md`. Pontos a verificar: no `components.md` os nomes reais são Header (Navbar) e Item de carrinho (CartLine); existem também Modal, Drawer, QuantityStepper, CartDrawer, AuthModal, CancelOrderModal, SessionAlerts, OrderItemsTable e Card base (não existe componente `Card` no código, só a classe de superfície). Fonte do app: Inter. Corrigir só o que divergir.
-3. **Fase 2:** 12 telas nativas na página 3 (proposta, tudo do manifest): 05-01, 05-02, 05-05, 06-02, 06-05, 06-06, 06-07, 07-02 (erro), 07-06 (vazio), 07-18 (vazio), 08-01 e 08-05 (mobile). Nenhuma foi feita ainda.
-4. **Fase 3:** demais telas com PNG (51), frame com nome `id nome`, PNG travado como referência; seções 09, 10 e 12 só texto (a 10 com `[X]`); a 11 usa `referencias_sem_imagem` do manifest (11-01 a 11-05, sem "Antes" real: o `README.md` explica que não existe commit anterior ao redesenho).
-5. **Fase 4:** conexões de `prototipo.json` (todas apontam para ids existentes; as que caírem em frame só de referência ficam pendentes).
-6. **Fase 5:** conferência por seção e contraste com `tokens.json` (`contraste.pares`).
-
-Estado por fase: Fase 1 pendente · Fase 2 pendente · Fase 3 pendente · Fase 4 pendente · Fase 5 pendente.
+Observação: os retângulos de gatilho estão empilhados no canto do frame porque o pacote não traz coordenadas dos botões; mover cada um para cima do botão certo.
 
 ## Inventário do pacote (conferido localmente)
 
