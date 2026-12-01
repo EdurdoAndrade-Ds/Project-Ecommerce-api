@@ -34,3 +34,4 @@ build/
 
 ### JTE ###
 /jte-classes/
+tools/figma-staging/.cache/
