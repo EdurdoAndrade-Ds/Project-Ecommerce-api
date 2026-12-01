@@ -106,7 +106,11 @@ try {
     try {
       await page.goto(server.origin + base.rota, { waitUntil: 'domcontentloaded' });
       await t.run(page);
-      await settle(page);
+      // O clique no botão do Dell rola a página; com o cabeçalho fixo, a captura de página inteira o
+      // fotografaria no meio, sobre os cards. Volta ao topo e espera estabilizar antes de capturar.
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.waitForFunction(() => window.scrollY === 0);
+      await settle(page, 400);
       const png = await page.screenshot({ animations: 'disabled', caret: 'hide', fullPage: true });
       fs.writeFileSync(path.join(OUT, `${t.id}.png`), png);
       // Mede com a janela do tamanho da página inteira, para nada ficar fora da tela (como no gerar-hotspots.js).

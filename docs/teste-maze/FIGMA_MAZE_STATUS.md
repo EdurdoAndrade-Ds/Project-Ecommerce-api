@@ -23,6 +23,7 @@ Missão EC T1: `05-01` → Adicionar iPhone 14 → `06-01-completa` → Adiciona
 - **Carrinho em `06-01-completa` não tem destino.** O selo mostra 1 e o drawer mostra 2 itens; sem destino, o participante precisa clicar no Dell antes. Se preferir permitir o atalho, basta ligar esse botão a `06-02`.
 - **A `06-01` original (janela de 900 px) saiu da fileira da T1** e foi para a fileira de Apoio (fim, x=17600), com as ligações intactas. No kit ela continua como tela de apoio.
 - As duas capturas ficam fora do `manifest.json` (como a `05-11-pago` do BookWise).
+- **Cabeçalho fixo na `06-01b` (corrigido em 2026-12-01).** O clique no Dell rolava a página e o print de página inteira fotografava o cabeçalho no meio, sobre os cards, com o topo vazio. O `capture-t1.mjs` agora volta a rolagem ao topo e espera a página estabilizar antes de capturar (nas duas telas). A `06-01-completa` saiu idêntica (nunca rolou). Imagem da `06-01b` trocada no Figma (frame `51:3`, 2880x3076) e a da `06-01-completa` reenviada (frame `51:2`, 2880x3020); áreas clicáveis e ligações intactas.
 
 ### Para refazer
 
