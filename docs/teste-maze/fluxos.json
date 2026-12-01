@@ -1,0 +1,92 @@
+{
+  "descricao": "Missoes do estudo no Maze: tela inicial e cliques esperados, em ordem. \"destino\" vem de hotspots.json.",
+  "missoes": [
+    {
+      "id": "T1",
+      "nome": "Encontrar iPhone 14 e Dell XPS 13, colocar no carrinho e abrir o carrinho",
+      "tela_inicial": "05-01",
+      "tela_sucesso": "06-02",
+      "cliques": [
+        {
+          "tela": "05-01",
+          "rotulo": "Adicionar iPhone 14 ao carrinho",
+          "destino": "06-01"
+        },
+        {
+          "tela": "06-01",
+          "rotulo": "Carrinho de compras, 1 item",
+          "destino": "06-02"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "nome": "Finalizar a compra sem estar logado, entrar, conferir os itens e confirmar o pedido",
+      "tela_inicial": "06-02",
+      "tela_sucesso": "06-07",
+      "cliques": [
+        {
+          "tela": "06-02",
+          "rotulo": "Finalizar Compra",
+          "destino": "06-05"
+        },
+        {
+          "tela": "06-05",
+          "rotulo": "Enviar: Entrar",
+          "destino": "06-06"
+        },
+        {
+          "tela": "06-06",
+          "rotulo": "Confirmar pedido",
+          "destino": "06-07"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "nome": "Pagar, perceber a sessao expirada, entrar de novo e chegar ao pagamento confirmado",
+      "tela_inicial": "06-07",
+      "tela_sucesso": "06-08",
+      "cliques": [
+        {
+          "tela": "06-07",
+          "rotulo": "Pagar R$ 15.899,00",
+          "destino": "07-10"
+        },
+        {
+          "tela": "07-10",
+          "rotulo": "Entrar novamente",
+          "destino": "06-03"
+        },
+        {
+          "tela": "06-03",
+          "rotulo": "Enviar: Entrar",
+          "destino": "06-08"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "nome": "Achar um pedido aguardando pagamento em Meus pedidos e cancelar",
+      "tela_inicial": "05-02",
+      "tela_sucesso": "06-10",
+      "cliques": [
+        {
+          "tela": "05-02",
+          "rotulo": "Meus pedidos",
+          "destino": "05-04"
+        },
+        {
+          "tela": "05-04",
+          "rotulo": "Cancelar pedido 14",
+          "destino": "06-09"
+        },
+        {
+          "tela": "06-09",
+          "rotulo": "Cancelar pedido",
+          "destino": "06-10"
+        }
+      ]
+    }
+  ]
+}
